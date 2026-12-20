@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T11:13:42.078682+00:00",
+ "aktualisiert": "2026-12-20T11:27:21.669253+00:00",
  "meldungen": [
   {
    "titel": "AI robotaxis challenge London’s iconic black cab industry",
@@ -28,6 +28,13 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnEzQXRJVzFuQlV0RlJMRjBoNVEzbUR5eEZSYTY5UUxlNldpYVJFazJZcEFHNWFPamRkQ2lrSVBzOGV3QzhjSFd3NHJEYnFENVFzQk1aUDU0Y2F4aDV4M214bVU4c2NYVkljUkhNQzdtUnNpclhJcjlCX01GcVItSTktZThycktQYmVsdmEtZnh6TDdCS05YZVN3?oc=5",
    "datum": "2026-12-20T07:04:31+00:00",
    "thema": "Data centres"
+  },
+  {
+   "titel": "Ziel mir keng!: Humanoid robots: when will I no longer have to tidy up myself?",
+   "quelle": "RTL Today",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEQzTGdTUll1YWwyUXVGN0FhbzJFdmpPdmdETDZQaXp2emxfYlFnZ1kta3F3Q3d4S3NMRjdXU1pwXzNHbktFZGE0UFpDdVEzWnVnWTlBV1d4UU1ONDU2NEFiNkVJY1Azd1A4UHdwR1I0SWxRS3h2SW1panN0c3VCallsRkFJSXJuU0lKcVhuaGNKMTJDOExHUElqUjd3bnJNazFSSW1hWUZTb2FSTEVLdEF0VzM2X2ViLXN1Nw?oc=5",
+   "datum": "2026-12-20T06:57:54+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "AI can't beat our Knowledge, say London's black cab drivers",
@@ -72,6 +79,14 @@
    "thema": "UK"
   },
   {
+   "titel": "Tesla App Update: 4 Cybercab Drop-Off Options, 0 Dates",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/tesla-app-4-64-0-cybercab-drop-off-four-options-zero-dates-dec-20/",
+   "datum": "2026-12-20T03:06:00+00:00",
+   "thema": "Self-driving",
+   "text": "Tesla's app version 4.64.0 lists Cybercab support, but Tesla has not said what it covers or when owners will see it. Reportedly, a teardown of the app code shows a flow for personally owned Cybercabs with four options for an empty car: finding parking, going home, circling nearby and staying parked. The details come from code, not an official announcement."
+  },
+  {
    "titel": "Export controls are the new hottest issue in AI: What to watch this week",
    "quelle": "Yahoo Finance",
    "link": "https://www.msn.com/en-us/news/other/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week/ar-AA2jZ20P",
@@ -114,13 +129,6 @@
    "thema": "Trade"
   },
   {
-   "titel": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-   "quelle": "Robotics Tomorrow",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-   "datum": "2026-12-20T02:07:49+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Taiwan to investigate companies named in new US tech blacklist",
    "quelle": "AsiaOne",
    "link": "https://www.asiaone.com/asia/taiwan-investigate-companies-named-new-us-tech-blacklist",
@@ -136,19 +144,12 @@
    "thema": "Robots"
   },
   {
-   "titel": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
-   "quelle": "InsideEVs",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5",
-   "datum": "2026-12-20T00:09:37+00:00",
-   "thema": "Self-driving"
-  },
-  {
    "titel": "Inside Scotland's biggest data centre: 10 things I learned",
    "quelle": "The Herald",
    "link": "https://www.heraldscotland.com/news/26829191.inside-scotlands-biggest-data-centre-10-things-learned/",
    "datum": "2026-12-20T00:00:00+00:00",
    "thema": "UK",
-   "text": "A reporter visited DataVita's DV1 facility, described as Scotland's biggest operational commercial data centre, and spoke with managing director Danny Quinn. The Scottish Government has announced a six-month consultation and a pause on major data centre planning decisions. Quinn said the company's back-up generators run on hydrotreated vegetable oil, which it describes as a low-carbon renewable fuel."
+   "text": "The article profiles DataVita's DV1 facility, Scotland's biggest commercial data centre. The piece notes a six-month consultation and a pause on major data centre planning decisions. A further facility is under construction, and a 120MW development is proposed on green belt land. Managing director Danny Quinn says the backup generators run on hydrotreated vegetable oil, a low-carbon renewable fuel."
   },
   {
    "titel": "Noetra Ships Japan's 110B and 226B Sovereign AI Models Early",
@@ -190,11 +191,26 @@
    "text": "National Grid and Microsoft disagree over Ofgem's plan requiring data centre developers to pay high up-front connection charges. The plan aims to ease a queue with connection dates reaching the 2040s. Deposits would range from £237,500 to £712,500 per megawatt. Microsoft claims the fees would deter speculative projects, while National Grid warns they would favour well-resourced US tech giants."
   },
   {
+   "titel": "Man takes his Tesla into the desert dunes and its performance on the sand is leaving people stunned",
+   "quelle": "Supercar Blondie",
+   "link": "https://www.msn.com/en-us/news/other/man-takes-his-tesla-into-the-desert-dunes-and-its-performance-on-the-sand-is-leaving-people-stunned/ar-AA2jXsBF",
+   "datum": "2026-12-19T22:06:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
    "titel": "Europe warned of threat to tax revenues from AI revolution",
    "quelle": "Financial Times",
    "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
    "datum": "2026-12-19T21:00:00+00:00",
    "thema": "UK"
+  },
+  {
+   "titel": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "The Star",
+   "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/chinese-student-claims-to-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-19T20:55:00+00:00",
+   "thema": "Robots",
+   "text": "A doctoral student at Zhejiang University claims to have completely solved JEPA, an alternative AI framework for training robots and self-driving cars. He pledged in a social media post to open-source the work but gave no timeline. No paper, code or benchmark data has been published. Yann LeCun, who proposed JEPA, reacted with an eyes emoji and then urged caution."
   },
   {
    "titel": "Why Howard Lutnick is testifying to US Congress about Nvidia – five key takeaways",
@@ -211,6 +227,13 @@
    "datum": "2026-12-19T19:54:00+00:00",
    "thema": "Self-driving",
    "text": "Tesla is preparing to sell its driverless Cybercab to select private buyers, according to The Wall Street Journal. One Austin buyer is still waiting for delivery. The car costs $29,990, plus a $299 monthly subscription for autonomous driving. Owners may drive only in approved areas and cannot use the car commercially."
+  },
+  {
+   "titel": "Germany’s ageing power grid feels the strain",
+   "quelle": "Free Malaysia Today",
+   "link": "https://www.msn.com/en-my/news/other/germany-s-ageing-power-grid-feels-the-strain/ar-AA2jX5KR",
+   "datum": "2026-12-19T19:13:42+00:00",
+   "thema": "Data centres"
   },
   {
    "titel": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
@@ -282,7 +305,8 @@
    "quelle": "Yahoo",
    "link": "https://www.yahoo.com/entertainment/tv/articles/pete-davidson-returns-saturday-night-045643377.html",
    "datum": "2026-12-19T16:00:00+00:00",
-   "thema": "Trade"
+   "thema": "Trade",
+   "text": "Saturday Night Live aired a cold open with Pete Davidson playing Commerce Secretary Howard Lutnick. The sketch mocked his attempt to shift blame over weak export controls on AI chips to China. At the real hearing, senators voiced doubts, and Lutnick pointed to Treasury Secretary Scott Bessent and Jamieson Greer. The skit also referenced the delayed blacklisting of Megaspeed."
   },
   {
    "titel": "GPT-6.3 Astra Tested: Zero Success Rate at \"Key Insertion\"; Beijing Humanoid Robot Innovation Center Says Embodied AI Firms Need Not Be Overly Anxious",
@@ -297,13 +321,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzNRY0U2bnJlM1BmTE9oM09TdXdxd1RsT1ZfY3BqRWhVNlNqaUg5Wmt0RHFZdE1fcDVmenF6LWlneW5NSHpXdkdWN2cxb255SWdwRkhNQnBWWUJVNkNyVlB4amVacjYyTXBCd1J2Z3VUUDVWZ0E4WDBuQXFBVWk0aVRJWXZGWU0yeVhz?oc=5",
    "datum": "2026-12-19T13:49:51+00:00",
    "thema": "Robots"
-  },
-  {
-   "titel": "A Pickup Hit Tesla’s Steering-Wheel-Free Cybercab 3 Days Into Miami Service. Musk Called the Coverage ‘Fake News’",
-   "quelle": "Yahoo",
-   "link": "https://www.yahoo.com/news/us/articles/pickup-hit-tesla-steering-wheel-200000458.html",
-   "datum": "2026-12-19T12:00:00+00:00",
-   "thema": "Self-driving"
   },
   {
    "titel": "The Case Against Banning AI Chips to China",
@@ -646,6 +663,14 @@
    "datum": "2026-12-18T07:00:00+00:00",
    "thema": "Robots",
    "text": "The author says artificial intelligence is being developed with almost no federal regulation. Artificial general intelligence could arrive within a year, the author writes, with armed humanoid robots possibly following. The author warns that a single crisis could trigger a cascade of failures across systems that sustain daily life, as safeguards that contained such spread have been weakened."
+  },
+  {
+   "titel": "How Roomba Sabotaged Its Own Success",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/video/roomba-sabotaged-own-success-203345443.html",
+   "datum": "2026-12-18T07:00:00+00:00",
+   "thema": "Care and home",
+   "text": "The article says iRobot, which invented the robot vacuum, has fallen behind rivals such as Roborock and Ecovacs. In March 2025 it launched a new Roomba line, then told investors two days later it might not reach the end of the year. The firm reported a $145 million net loss for 2024 and a 47% fall in US sales."
   },
   {
    "titel": "Hyundai boosts investment in Saemangeum AI data centre to KRW 10 trillion",
@@ -1186,13 +1211,6 @@
    "thema": "Trade"
   },
   {
-   "titel": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-   "quelle": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5",
-   "datum": "2026-12-16T22:05:00+00:00",
-   "thema": "Trade"
-  },
-  {
    "titel": "Auto industry: Physical AI could widen China’s lead",
    "quelle": "Table.Briefings",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2x4R2x5eERvRDNiX2k0SjBqUFNVYThBVU1uOWszNE9oSzdXMGxIdFdhclZ6RE1WaXFRLTlhajBVYjNfSlBsUWctU09MbUF4RUVvWDhLWTlwd0ZmMjZMNjRacjlwSHlma2JDRlpoaFpsSlRqWEdqR054cllPdWljTjZ2NmZNMmo2LUpR?oc=5",
@@ -1388,6 +1406,13 @@
    "datum": "2026-12-16T13:05:00+00:00",
    "thema": "Robots",
    "text": "Agility, a humanoid robotics company listed on Nasdaq as AGLT, says its commercial pipeline has grown from 30 to 40 customers and prospects since October 2026. The company reports eight new customer facility deployments signed in 2026 and a new 50,000-square-foot facility in Pittsburgh. It also says GXO will deploy Digit at two more US sites from early 2027."
+  },
+  {
+   "titel": "Europe gets second chance to head off US chip curbs",
+   "quelle": "Politico Europe",
+   "link": "https://www.politico.eu/article/europe-gets-second-chance-to-head-off-us-chip-curbs/",
+   "datum": "2026-12-16T12:56:00+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Eufy vs Dyson robot vacuum cleaners: which brand is best?",
