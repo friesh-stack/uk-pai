@@ -1,11 +1,253 @@
 {
- "aktualisiert": "2026-12-27T21:50:46.104413+00:00",
+ "aktualisiert": "2026-12-28T14:52:54.850177+00:00",
  "meldungen": [
+  {
+   "titel": "Otech opens 10MW tier III data centre in Oman's Firq",
+   "quelle": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5vY3pobF85LTJ0MHY1eFp2cGxBYVNBUVZoVGRRREtOaFFnLUVJWmIyUlN6M0xlVE1OaGo5SkVSVU92V3lacWhteWZuMlpXREgxc3RMYV9yblRfdE5aUnkwMGg0QWVFeGRiUTdsd1lWdjlmTjB0V0tvNVV0X254VkxqVXducmtGaDJKMXNlbFR3YlJtdjhhc0Rn?oc=5",
+   "datum": "2026-12-28T10:24:53+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "This Year's Best Data Centre UNCUT Interviews",
+   "quelle": "Data Centre Magazine",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVFrLW50NWt4Z1ROSTRsU2czZXBiUEdvLVhLT0tRYVN6bGpzdG8wY3p4ZXlXMTdIOEJ6dWNULXhLN1d6dlQ1Q2dmTzBfRGtkOXhqcW5XbDl4QkxHa3JYNXpJNGU5SnRvTjV0YUZ2ajdnSExjN2ctODVZeXZzTEhSeHFUMThYTEhhYWlfZ2Rpc2k0OWRVZ0ZzWUZoOW82dVU?oc=5",
+   "datum": "2026-12-28T08:30:00+00:00",
+   "thema": "UK"
+  },
+  {
+   "titel": "Can a Robotaxi Handle Your Street? An Interview With Wahaab Siddique",
+   "quelle": "TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UU09PTlBBSHdZQzMyU0FvSzlMRzNtT0xJb3hjYnVOUWNYSGE4Ym52WE5xaXItMGoxMmlJaEJfQ2xDWU5VZnlmV0NyTmRkN3FXcXNnLXJXdU5qVDZrZHpUTmRFdFhOc3I3RHpDNHhhdDFJR0dG?oc=5",
+   "datum": "2026-12-28T07:49:49+00:00",
+   "thema": "UK"
+  },
+  {
+   "titel": "CES 2027 preview: Jensen’s comeback, price hikes and the rise of physical AI",
+   "quelle": "Cybernews",
+   "link": "https://cybernews.com/events/ces/ces-2027-preview-jensens-comeback-price-hikes-and-the-rise-of-physical-ai/",
+   "datum": "2026-12-28T06:38:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Equirus InnovateX Fund sees 2027 as turning point for Physical AI in India",
+   "quelle": "Business Standard",
+   "link": "https://www.business-standard.com/technology/artificial-intelligence/equirus-innovatex-fund-sees-2027-as-turning-point-for-physical-ai-in-india-126122800531_1.html",
+   "datum": "2026-12-28T06:24:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Trump says he won’t sign chips export control bill but it will become law without him",
+   "quelle": "Sun Sentinel",
+   "link": "https://www.sun-sentinel.com/2026/12/28/trump-chip-export-control-bill/",
+   "datum": "2026-12-28T06:22:00+00:00",
+   "thema": "Trade",
+   "text": "A new US export control law covering advanced computer chips will take effect on 1 January. President Donald Trump said he would not sign it but would let it advance. Congress passed the measure unanimously. Trump called it unnecessary and damaging to relations with China. He also claimed it led China to drop its pledge to buy American farm goods."
+  },
+  {
+   "titel": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+   "quelle": "Electrek",
+   "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "datum": "2026-12-28T06:13:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable'",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-calls-taiwan-part-china-141415022.html",
+   "datum": "2026-12-28T06:13:00+00:00",
+   "thema": "Trade",
+   "text": "Taiwan's foreign ministry rejected President Donald Trump's description of the island as part of China. Trump made the remark in a social media post criticising a bill tightening chip export limits on China. The Wall Street Journal reported that Trump privately warned lawmakers that limiting China's access to advanced AI chips could make an invasion of Taiwan inevitable."
+  },
+  {
+   "titel": "Tesla robotaxi expands Houston service area",
+   "quelle": "Electrified",
+   "link": "https://www.msn.com/en-us/news/other/tesla-robotaxi-expands-houston-service-area/vi-AA2g7vge",
+   "datum": "2026-12-28T06:09:30+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Humanoid robots in Africa: Can the continent build its own?",
+   "quelle": "DW",
+   "link": "https://www.msn.com/en-gb/technology/artificial-intelligence/humanoid-robots-in-africa-can-the-continent-build-its-own/ar-AA2ktKWj",
+   "datum": "2026-12-28T06:09:00+00:00",
+   "thema": "UK"
+  },
+  {
+   "titel": "Explosion in illegal coal mine in Meghalaya, U.S. restriction on chip exports and more: The week in 5 charts",
+   "quelle": "The Hindu",
+   "link": "https://www.thehindu.com/news/explosion-in-illegal-coal-mine-in-meghalaya-us-restriction-on-chip-exports-and-more-the-week-in-5-charts/article71858433.ece",
+   "datum": "2026-12-28T06:09:00+00:00",
+   "thema": "Trade"
+  },
+  {
+   "titel": "First Thing: Trump says US has attacked Cuba",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+   "datum": "2026-12-28T06:03:00+00:00",
+   "thema": "Trade"
+  },
+  {
+   "titel": "Silicon Sands update – how Blackpool’s multi-million pound data centre scheme will move forward in 2027",
+   "quelle": "Blackpool Gazette",
+   "link": "https://www.blackpoolgazette.co.uk/news/silicon-sands-update-how-blackpools-multi-million-pound-data-centre-scheme-will-move-forward-in-2027-9525187",
+   "datum": "2026-12-28T06:00:00+00:00",
+   "thema": "UK",
+   "text": "Construction on the first phase of Blackpool's Silicon Sands data centre park is due to start towards the end of 2027. The first facility will be a 6MW low-carbon centre with 20,000 sq ft of office space. Blackpool Council says it will use renewable power, closed-loop cooling and heat reuse. Protesters have raised concerns about light, noise and waste."
+  },
+  {
+   "titel": "Lucid is surprisingly about to get a head start on Rivian in a key strategy",
+   "quelle": "The Motley Fool",
+   "link": "https://www.msn.com/en-us/autos/general/lucid-is-surprisingly-about-to-get-a-head-start-on-rivian-in-a-key-strategy/ar-AA2ktjEm",
+   "datum": "2026-12-28T05:56:01+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Can Innodata Make Physical AI Its Next Recurring Revenue Engine?",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/innodata-physical-ai-next-recurring-131500667.html",
+   "datum": "2026-12-28T05:15:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Elon Musk Claims Robots Could Build Castles for Everyone While Land Costs Still Show a $120,000 US Gap",
+   "quelle": "International Business Times UK",
+   "link": "https://www.ibtimes.co.uk/elon-musk-claims-robots-could-build-castles-everyone-while-land-costs-still-show-120000-us-gap-1841319",
+   "datum": "2026-12-28T05:08:00+00:00",
+   "thema": "UK",
+   "text": "Elon Musk, chief executive of Tesla, has claimed that AI and robotics could make castles and penthouses accessible to ordinary people. He made remarks at an investment conference and in a social media post. Research by the National Association of Home Builders found median lot values of $170,000 in the Pacific division and $50,000 in the South Atlantic division."
+  },
+  {
+   "titel": "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/lg-innotek-unveil-innovative-solutions-130000837.html",
+   "datum": "2026-12-28T05:00:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Montenegro's EPCG postpones vote on power supply to planned data centre",
+   "quelle": "SeeNews",
+   "link": "https://seenews.com/news/montenegros-epcg-postpones-vote-on-power-supply-to-planned-data-centre-1307454",
+   "datum": "2026-12-28T05:00:00+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Wall Street Expects About 479,600 Tesla Deliveries. Here’s What It Would Take for a Record Year",
+   "quelle": "24/7 Wall St.",
+   "link": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/",
+   "datum": "2026-12-28T04:18:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Watch – After years of load shedding, Eskom has spare power for data centres",
+   "quelle": "Daily Maverick",
+   "link": "https://www.msn.com/en-za/money/general/watch-after-years-of-load-shedding-eskom-has-spare-power-for-data-centres/ar-AA2ksD1G",
+   "datum": "2026-12-28T04:12:35+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Oracle Expands AI Infrastructure With 832 MW Data Center and Major Cloud Deals",
+   "quelle": "konsulteer.com",
+   "link": "https://www.konsulteer.com/article/oracle-expands-ai-infrastructure-with-832-mw-data-center-and-major-cloud-deals",
+   "datum": "2026-12-28T04:00:00+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Musk’s SpaceX-Tesla Megamerger Isn’t Dead. It’s Just Shelved",
+   "quelle": "Forbes",
+   "link": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/",
+   "datum": "2026-12-28T03:30:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Aeroflex Industries: Can a 20x Capacity Expansion Help It Dominate India's Liquid Cooling Market?",
+   "quelle": "Trade Brains",
+   "link": "https://tradebrains.in/premium/aeroflex-industries-can-a-20x-capacity-expansion-help-it-dominate-indias-liquid-cooling-market-12956500",
+   "datum": "2026-12-28T03:30:00+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Nearly 30 Driverless Waymo Cars Swarm Miami Woman's Home at 2 a.m. After App Sends Festival Riders There",
+   "quelle": "International Business Times AU",
+   "link": "https://www.ibtimes.com.au/waymo-robotaxis-miami-residential-street-festival-pickup-1882104",
+   "datum": "2026-12-28T03:10:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Singapore prosecutors charge Megaspeed in case linked to illegal transfer of Nvidia chips to China",
+   "quelle": "LBC",
+   "link": "https://www.lbc.co.uk/article/singapore-megaspeed-nvidia-china-5HjdpyB_2/",
+   "datum": "2026-12-28T00:34:00+00:00",
+   "thema": "Trade"
+  },
+  {
+   "titel": "Fear and greed – two factors which explain Trump’s chip export protest",
+   "quelle": "inews.co.uk",
+   "link": "https://inews.co.uk/news/world/fear-and-greed-explain-trumps-chip-export-protest-5012260",
+   "datum": "2026-12-27T23:34:00+00:00",
+   "thema": "Trade"
+  },
+  {
+   "titel": "Nexgram terminates RM250mil fund-raising mandate for Cyberjaya AI data centre",
+   "quelle": "The Star",
+   "link": "https://www.thestar.com.my/business/business-news/2026/12/28/nexgram-terminates-rm250mil-fund-raising-mandate-for-cyberjaya-ai-data-centre",
+   "datum": "2026-12-27T22:59:00+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "BMW’s Figure 03 Humanoid Robot Test Ended by October: Report",
+   "quelle": "Electric Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVZFRjRsUk9oeUEwaFpkcmRqNDJUNmtwazdPNURucnM4X1hfaVZKU0phc2p0WmxvVE5oWVVxbGlCREl4aGVMYXlDX3VCZWFyWkprQjZFbENLdVpJZHAtUlowZlpsRFJvZkFDWEdCQndyVEVTRXl0NTFiM2hHa2VlTFpra1JrQnFkODRZb1RPY1lxZlItejJj?oc=5",
+   "datum": "2026-12-27T19:59:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Nobody Can Agree On What A Robotaxi Should Look Like",
+   "quelle": "InsideEVs",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNzI0bDJYOHo0d2w2OW5TZXFXTDJTcHZnQm9UazN0QUZDTlk1aEVfN21sN2lDWU55ajdlelZPSk1oc2JULWtWUk1JQ0FFcDR4bVBTN1Q1al9mWEFndmFjTG5uRnFMUDFCdkJzNzhHVlE4b3ZZWFE?oc=5",
+   "datum": "2026-12-27T19:45:20+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Robots can now outrun Usain Bolt. So why are they still so hilariously dumb?",
+   "quelle": "Science Focus",
+   "link": "https://www.sciencefocus.com/future-technology/robots-can-break-world-records-cant-be-trusted-in-your-kitchen",
+   "datum": "2026-12-27T19:00:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Tesla Robotaxi will be a 24/7 service: here’s when",
+   "quelle": "Teslarati",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82cUZpa05VbkFFbnFNb1dRYnVCNER2QUs0S0JyRmVOcE1CLUdNSWJKMmdCTUUxbVltSG85SjYycVdyaXRVcl80TFdfMUp0TlAwWUJqWG1Sa25RR2UzeFRyWThuN3o?oc=5",
+   "datum": "2026-12-27T18:38:45+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Lucid And Uber Will Bring Robotaxis To Houston Next",
+   "quelle": "InsideEVs",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmdZejRzMnA3ZU1aVWV6bHRNTEMwRmlMV2JNcC1FUVVtMm5CQy0zamtUZDRLMXoyd2NyNGxublkwZUZ6eFZDek1OTkdzRVIxdWJrblJodmxoUnluNEdsNEhqQ0xrUWwyRVJXSktUb0ZsdnhKdGVCWGYtVUNCSGFJVU5kT2dSc0pJVXdvOGRn?oc=5",
+   "datum": "2026-12-27T18:20:51+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Elon Musk says soon anyone can live in a castle as long as you don't just insist on one thing",
+   "quelle": "TheStreet",
+   "link": "https://www.msn.com/en-us/news/money/elon-musk-says-soon-anyone-can-live-in-a-castle-as-long-as-you-dont-just-insist-on-one-thing/ar-AA2krK3a",
+   "datum": "2026-12-27T17:07:00+00:00",
+   "thema": "Care and home"
+  },
   {
    "titel": "China Wants AI Companion Robots to Have an Emotional Kill Switch to Stop Human Dependency",
    "quelle": "www.techtimes.co.uk",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHpOd2V4SWIwcHdqX0NIa2NGd3llbWlNR25yU0Y0NXlIZGNtaW1MYTRQcG9NNkp0ekR0Ym9fdlg1LWJqMDZRMkt5eEdiU2xTYWI2eDI3ZThvVXNvWUk4SjJmdmNnMjBZUEJBQzk5NHRGRWVQbzlDQVV0VzNGdlhGRU5nUmxlZw?oc=5",
    "datum": "2026-12-27T16:00:56+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+   "quelle": "Dezeen",
+   "link": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+   "datum": "2026-12-27T16:00:00+00:00",
    "thema": "Robots"
   },
   {
@@ -16,33 +258,25 @@
    "thema": "UK"
   },
   {
-   "titel": "White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”",
-   "quelle": "Blockonomi",
-   "link": "https://blockonomi.com/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable/",
-   "datum": "2026-12-27T13:33:00+00:00",
-   "thema": "Trade",
-   "text": "The White House has warned Republican lawmakers that new chip export restrictions make a Chinese attack on Taiwan inevitable, according to Axios. Trump said he would sign the AI chip bill, which targets Nvidia's most advanced processors. China's Commerce Ministry threatened retaliation and focused its response on trade. A White House official argued the bill largely duplicates existing controls."
+   "titel": "How Geely's charging robots find the port and plug in by themselves",
+   "quelle": "GlobalChinaEV",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaURRcUZoM0tYRDdINWpCTHB2cmhHeEpJeml6U3ZDNjdEYk9UazlXRzRkYVlrUFc0OWlZMWMxbDFLTTF5YW41enU2bnVfU1hhLU9XbGZGYm5iZVcydE5hVk02WjZKNmtGaTBVUVEtNlpxcUJfbnVJcEVrWDFTWkxUdG1mclcwLVFhektIMGF3NXFCZkNrUlg5WmtrUjByZjJZSW1n?oc=5",
+   "datum": "2026-12-27T15:39:01+00:00",
+   "thema": "Care and home"
   },
   {
-   "titel": "Trump says he’ll sign the AI chip bill despite warning it could lead to World War III",
-   "quelle": "Idaho Learning News",
-   "link": "https://www.msn.com/en-us/news/other/trump-says-he-ll-sign-the-ai-chip-bill-despite-warning-it-could-lead-to-world-war-iii/ar-AA2kr3Ji",
-   "datum": "2026-12-27T13:19:30+00:00",
+   "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "quelle": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "datum": "2026-12-27T13:54:00+00:00",
    "thema": "Trade"
   },
   {
-   "titel": "Flying in or out of Las Vegas? Consider an autonomous vehicle",
-   "quelle": "8NewsNow.com",
-   "link": "https://www.msn.com/en-us/news/other/flying-in-or-out-of-las-vegas-consider-an-autonomous-vehicle/ar-AA2krlxR",
-   "datum": "2026-12-27T13:02:43+00:00",
+   "titel": "Waymo Raised Money “Basically at Uber’s Valuation.” That Makes Uber Look Cheap",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/waymo-raised-money-basically-uber-213707763.html",
+   "datum": "2026-12-27T13:37:00+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "BMW’s Figure 03 Humanoid Robot Test Ended by October: Report",
-   "quelle": "eletric-vehicles.com",
-   "link": "https://eletric-vehicles.com/bmw/bmws-figure-03-humanoid-robot-test-ended-by-october-report/",
-   "datum": "2026-12-27T11:59:00+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "From racecourse to factory floor – a year following humanoid robots",
@@ -52,11 +286,12 @@
    "thema": "Robots"
   },
   {
-   "titel": "You don't need capital: Elon Musk tells Tim Pool anyone could run a 20-car robotaxi fleet. Here's the catch landlords already know",
-   "quelle": "Moneywise",
-   "link": "https://www.msn.com/en-us/news/other/you-dont-need-capital-elon-musk-tells-tim-pool-anyone-could-run-a-20-car-robotaxi-fleet-heres-the-catch-landlords-already-know/ar-AA2kqwaw",
-   "datum": "2026-12-27T11:10:00+00:00",
-   "thema": "Self-driving"
+   "titel": "CES 2027 Preview: Physical AI Takes Center Stage, Robots Face the Critical Test of Commercial Implementation",
+   "quelle": "eu.36kr",
+   "link": "https://eu.36kr.com/en/p/4130470060106501",
+   "datum": "2026-12-27T11:39:00+00:00",
+   "thema": "Care and home",
+   "text": "The Consumer Technology Association expects over 4,100 exhibitors at CES in Las Vegas from January 6 to 9, 2027, marking the event's 60th anniversary. The exhibition area is about 267,000 square meters. Robotics submissions to the Innovation Awards rose 74 percent. Galaxy General Galbot ET1 has won a robotics Best Innovation Award."
   },
   {
    "titel": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
@@ -67,20 +302,6 @@
    "text": "A privately owned Tesla Cybercab drove off alone to charge while its owner walked his dog, in a clip he shared on X. He said the car cannot charge at home, so it uses a nearby supercharger staffed by Tesla employees. Musk has described a shared fleet that earns owners money. Privately owned Cybercabs are not yet earning fares."
   },
   {
-   "titel": "2027 Will Be Critical for AI, SpaceX and Tesla",
-   "quelle": "NextBigFuture",
-   "link": "https://www.nextbigfuture.com/2026/12/2027-will-be-critical-changes-for-ai-spacex-and-tesla.html",
-   "datum": "2026-12-27T10:29:00+00:00",
-   "thema": "Self-driving"
-  },
-  {
-   "titel": "Tesla Drops $5 Cybercab Fare in Miami, and Riders Now See Up to $15",
-   "quelle": "evxl",
-   "link": "https://evxl.co/2026/12/27/tesla-ends-miami-5-dollar-cybercab-fare-16-days/",
-   "datum": "2026-12-27T10:27:00+00:00",
-   "thema": "Self-driving"
-  },
-  {
    "titel": "Bowel cancer robot cuts time in hospital to one day",
    "quelle": "The Times",
    "link": "https://www.thetimes.com/uk/healthcare/article/bowel-cancer-robot-6twknncgf",
@@ -88,19 +309,11 @@
    "thema": "UK"
   },
   {
-   "titel": "Amazon's $50,000 Robot Sprout Still Topples Over Mid-Demo, Mass Market Years Away",
-   "quelle": "Hoodline",
-   "link": "https://hoodline.com/2026/12/amazon-s-50-000-robot-sprout-still-topples-over-mid-demo-mass-market-years-away/",
-   "datum": "2026-12-27T08:51:00+00:00",
-   "thema": "Care and home",
-   "text": "Amazon's Fauna Robotics unit is testing Sprout, a 50-pound humanoid robot. The robot can climb stairs, grab objects and be teleoperated, and Fauna was selling it for $50,000. During a Bloomberg News demonstration, Sprout collapsed several times as its motors overheated, according to the Seattle Times. Fauna chief executive Rob Cochran has said mass-market home use remains years away."
-  },
-  {
-   "titel": "SOOP Unveils Supers Humanoid Robot to Film Livestreams",
-   "quelle": "Emergent",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15VnhBdTJsOXA5amZhTWV1RTN3aTNrVndqSGtQdFZSY0lTTUhWS19YR09ia0Z4WlNFMHhfelhWMkhJLUtzTE5CNEVBck5TME5wU1pzMF9WMFFQSGMtU1ZJSElwUDZBaHpMVy1yNnQxZDJmUkRhSHdRaVN0Zw?oc=5",
-   "datum": "2026-12-27T08:10:58+00:00",
-   "thema": "Robots"
+   "titel": "Unwrapped a robot vacuum for Christmas? Tick off these 6 setup steps before letting it tackle its first cleaning run",
+   "quelle": "TechRadar",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQeGsyQjg0U0swZVE3UjlfLW5hQ3NvQ3NzMjgyWXh5eVMwOWlDdGJuMXkxWlRDeWtKX01SSHpVUDBjQTUyMUxhOHZHYVBkamdOUGtzUHUtalFFRVVCWmg1SVloTlpDMzEweUNjZVNkb3JCc1BwdXlnNVNhZ3hnSmp3YXp2eUUxUlNBX1VPV3NvVXZRQks2M3pYQWQyODJrOVNtRElsVE9CdXlGejAtR1U3OEdTd2liZVVMVkhRYmhILXRsRi1sczVtOTlBYzdfbnJ1cDFZa2d3c0ZTd3Y5VVRuVE8zMHlhLWloY0lzdTRmb29GelBsQ3NrNThUbnNyT3NfVkJFLThmUWpQR2V0QkpGNw?oc=5",
+   "datum": "2026-12-27T09:00:00+00:00",
+   "thema": "Care and home"
   },
   {
    "titel": "One man’s appeal stopped a €1.5bn data centre as Europeans push back",
@@ -111,20 +324,6 @@
    "text": "A retired scientist's planning appeal led Ireland's national planning body to overturn permission for a €1.5bn data centre in Killala, County Mayo. The planners said the developer, Avaio Digital, had not shown the power grid could support the site. Projects in Italy, France and Finland were withdrawn, suspended or ordered to stop work."
   },
   {
-   "titel": "CES prototypes vs products likely to ship",
-   "quelle": "Jon Rettinger",
-   "link": "https://www.msn.com/en-gb/news/other/ces-prototypes-vs-products-likely-to-ship/vi-AA2fYnQ5",
-   "datum": "2026-12-27T07:53:57+00:00",
-   "thema": "Care and home"
-  },
-  {
-   "titel": "How Geely's charging robots find the port and plug in by themselves",
-   "quelle": "globalchinaev",
-   "link": "https://www.globalchinaev.com/post/how-geelys-charging-robots-find-the-port-and-plug-in-by-themselves",
-   "datum": "2026-12-27T07:39:00+00:00",
-   "thema": "Care and home"
-  },
-  {
    "titel": "Humanoid robots: How close is the takeover?",
    "quelle": "Sky News",
    "link": "https://news.sky.com/video/humanoid-robots-how-close-is-the-takeover-13625064",
@@ -132,11 +331,11 @@
    "thema": "UK"
   },
   {
-   "titel": "What Figure's $250,000 Site Manager Doesn't Tell You",
-   "quelle": "ainvest",
-   "link": "https://www.ainvest.com/news/what-figures-250-000-site-manager-does-not-tell-you-2612/",
-   "datum": "2026-12-27T05:46:00+00:00",
-   "thema": "Care and home"
+   "titel": "Merseyside Police to use AI voice to answer calls",
+   "quelle": "The Telegraph",
+   "link": "https://www.telegraph.co.uk/news/2026/12/27/merseyside-police-to-use-ai-voice-to-answer-calls/",
+   "datum": "2026-12-27T05:40:00+00:00",
+   "thema": "UK"
   },
   {
    "titel": "Elon Musk's $50B SpaceX Data Centre Faces Four Appeals After Proposing Expansion to 1,351 Acres",
@@ -145,14 +344,6 @@
    "datum": "2026-12-27T05:21:00+00:00",
    "thema": "UK",
    "text": "Four appeals challenge the conditional planning approval for SpaceX's proposed $50 billion data centre near Willcox, Arizona. The approval covers the original 747 acres, not the enlarged 1,351-acre footprint in revised plans. Appellants, including residents and environmental groups, question round-the-clock construction, floodplain locations and wildlife impacts. SpaceX claims the campus could create about 1,000 permanent jobs."
-  },
-  {
-   "titel": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision",
-   "quelle": "investinglive",
-   "link": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/",
-   "datum": "2026-12-27T05:21:00+00:00",
-   "thema": "Trade",
-   "text": "Trump has not yet signed a bill tightening AI chip curbs on China, though he said he would approve it. It becomes law if he takes no action by 1 January, per Reuters. The most advanced chips could not be licensed for sale to Chinese companies. China has promised countermeasures but not said what they are."
   },
   {
    "titel": "Figure's 400-Robot Dishwashing Fleet Is a Data Factory, Not a Sales Force",
@@ -178,12 +369,26 @@
    "text": "Geely plans to show EV charging robots, its Super EVA AI agent and four cars at CES 2027 in Las Vegas. None of the cars, Zeekr 9X, 8X, 009 and Galaxy Battleship 700, is sold in the US. Geely says the robots suit home, community and public use. Reports give no price for the robots."
   },
   {
+   "titel": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/politics/articles/existential-threat-huge-bonus-high-100052671.html",
+   "datum": "2026-12-27T02:00:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
    "titel": "Canadian Army testing use of robot dogs for bomb disposal",
    "quelle": "CBC.ca",
    "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
    "datum": "2026-12-27T01:01:00+00:00",
    "thema": "Robots",
    "text": "The Canadian Army is testing Spot, a Boston Dynamics robot dog, for bomb disposal. During an October exercise at CFB Gagetown, the robot placed an explosive charge beside a downed drone, and engineers detonated it from a safe distance. The Joint Command says AI-assisted navigation could make the robot easier for soldiers to learn."
+  },
+  {
+   "titel": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says",
+   "quelle": "Electric Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2cwX1Jpb3pOZUNCeWtINjllNmZ2ZkRYLUZnalh5LXdJM3c0SFRaRjR5ckxveHpNREctLUFtdXJjandqUVBpem9TdG5ETXhnNHlrUkZRZmJtQ0hjRHBlcGJaT2xUR05QU0Uxc3BTWFBnMUYzVGQ4U3RraEFKNzZBOVJ1LThFVzg1Y0dTYzJHS0loV0RiRXJLVFFTbC1BQXV3ektBTVkwRQ?oc=5",
+   "datum": "2026-12-26T22:06:20+00:00",
+   "thema": "Self-driving"
   },
   {
    "titel": "SpaceX’s AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
@@ -224,6 +429,13 @@
    "thema": "Robots"
   },
   {
+   "titel": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist",
+   "quelle": "Gadget Review",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJyOVhWX2RnMWdHVUszVXpfU0EwRC05OHJTMnNWTU1fV0pmc2l6aGdQTE5GZFdzem5qaHVlM0lKb1ctZzRSdkY4d2xqa1E0ajNYeU8zZXJLdUhrNG0xOEVwM01oQlpMRFF5S2NPbTFfa2pCWDgtT1NSTGpZSDNGODktSk1GVEs5cVlBR2xEWlpaSnp3b2Nxa2ZTZWNfR29DbHc?oc=5",
+   "datum": "2026-12-26T17:13:29+00:00",
+   "thema": "Self-driving"
+  },
+  {
    "titel": "Zoox, Amazon's robotaxi company, seeks approval to operate in SF",
    "quelle": "AOL.co.uk",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzh0MmJTbE1Eb0w0bVR4aDhwM254VGZHcGJndzBoQ3lDLTMtRjFVU09uMXhENXgzNVhlald4SUtUWV9yeXpFTVYyeUFOTU90LW5DT190U2J1N08tcl85OUlldi1GR2l3XzQ5SDVpcV92VWJabXo2QlRjVFBhWmNpX1hUeGYxdk4t?oc=5",
@@ -245,13 +457,6 @@
    "thema": "Robots"
   },
   {
-   "titel": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-cdns-raised-020653297.html",
-   "datum": "2026-12-26T16:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Ukrainian soldiers use ground robot to evacuate civilians",
    "quelle": "East London and West Essex Guardian Series",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNczR4VFlsM19ZUTY1WjBWYTVjS3Q3Z2Joc1BBVndpRmwtUkdFaW9iX3RLZjU0NlVmM0RFQnhoSkxEVFRGemFicktwaFhLRGNMLTM2YVhYaW9Wal9NR0tJMmhNNTN3d3N4aDdiSW1LV3ZGS0RuZ1ZQMW5keGl3eW5wV1lWRlgzWUlSNUtmZlduZmJBUjBHSTRMZUJEYWJwQ3gwR0p3Ym51OWQ1YWJtRHRzaWhn?oc=5",
@@ -266,11 +471,32 @@
    "thema": "Robots"
   },
   {
+   "titel": "South Korea's SOOP Unveils Humanoid Robot 'SOOPers' and Expands Content Support to 120 Billion Won Next Year",
+   "quelle": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SM3JSN1dSSHE5Z3RRdGx6VW5GTE5xTmpVU1pLRXJOWVBadkk1NnB5TUJ6Z0MwUTNhSFczVHFYc0tEWEZmUURXWjlKckFDeEZTRUFHTkd1b1R2QmVONS1JZzltZ21WcVFHNkJ3MEQ5bFA1VnY5UGc?oc=5",
+   "datum": "2026-12-26T12:35:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Carmarthenshire clinic hosts UK launch of robotic exoskeleton",
+   "quelle": "Herald.Wales",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUkUtYTc1TklQTnhwOWJBS1hUTkRpRVlKSXFrVXMzNHNQc0h4Y2hOVHVEZE9iN1hlZXFOR3I4cEZSU0ZJM2VqRk1pQVI0Ujk0bERJUFJjOXByZ2puYVdwUmpiUGVvV2NmcnJURi1iZmx1UU5RZklFTDdJcURfaTRHTUJIZG9QTGczeWVmeGRGRTNXSTdhQVhlRllneUt5dw?oc=5",
+   "datum": "2026-12-26T12:15:59+00:00",
+   "thema": "UK"
+  },
+  {
    "titel": "Humanoid robot shows off balancing skills on a rolling ball",
    "quelle": "Xinhua",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FZ2dKOFR4eTVVX1ZaMTEwNHdSMUdMTVRkQWo2Y2ZuTHNMWjBHNzRIMEtSRjlNWnAtYVFOWXByTC12Z19sNmNCRWtESzlJSVUxa1UwdHN1U0xlSlkxY3J2SzhMeGhEM1RqV2ZRV2Z3dUVvek1mQnlvaEpDNA?oc=5",
    "datum": "2026-12-26T11:35:15+00:00",
    "thema": "Robots"
+  },
+  {
+   "titel": "Global Semiconductor Market Insights, Future Outlook",
+   "quelle": "Spherical Insights",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPWnJHdEVVeEZRMjNtR2d5RkN3TTlOYVBEeDRKRWFqbVBKQnowOVh5LW9TUHV1V3FWRlNsRzRrbGw1c0ZyaTZXVVhLZ20wc1RoVVpZZTg2QkxrV0ZrbDNUazEyenA2Vjl4SlBxLXdEX0EzQXVxbEJIQzlxcHZ1MzlPbFZ0Y25zUzdXbmFxcE5Gb3hBNVZ6QmdYQ0VPeG9jTTFyYXhFVTlSX05kSXc1WktSbUl2WG5CTm9mVzNrb0s0Q2F3bkxrQWVtelFQdDUxejRtLUt6MFN4ZnhicndmSENsWkFjOTFkTGVyRWpNU05MTk1EYTZoNzgtVktJc3YtQktZeUg4b0tidTRzWUljQjFBTUE0MTRrZjBOQkQxZ3A2OE5CalZFZnlRNkI3U3ZCTWRITmc?oc=5",
+   "datum": "2026-12-26T11:00:18+00:00",
+   "thema": "Data centres"
   },
   {
    "titel": "A wave of local moratoriums is testing Ontario's AI data centre push",
@@ -285,20 +511,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGlrUzQtQWlWci1RaC05eW56bVFwcF80UjdoNGR0OWpwUEd4eFdGUDM0bjBCa0k4VmFFNU1jSW1YNkNpRlZKOXRobEdmQTNndUc4ZlppYlFlSXhKeDBrSFR0Ti1hMjdWbXlJWHlXTm55TGFNWXZtdmxLcWpZa3JGdUxQcHRveDJ5YUZvU3hpVWPSAZYBQVVfeXFMUEk1YkNrTXZERXctRGFHT2Q4TzF0dVlianB5WXhnLUEyUVpUTWk5c2pJM2hNbXE4Zk1NajhBWWJiWDVoMGhLazJtV1lHVVVhUXN2VXQzX2RlZEt3bzRNdnREeGkyeUhhM0RFbTFTMldVRTQtREtfZDBUckVIS1JXeWhkb1pGTlJpYkwtQmRJdXk5ZlgzUWF3?oc=5",
    "datum": "2026-12-26T09:51:00+00:00",
    "thema": "UK"
-  },
-  {
-   "titel": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist",
-   "quelle": "Yahoo",
-   "link": "https://www.yahoo.com/news/us/articles/burglars-turn-waymo-robotaxi-getaway-171329943.html",
-   "datum": "2026-12-26T09:13:00+00:00",
-   "thema": "Self-driving"
-  },
-  {
-   "titel": "🔥 Tesla robotaxi filmed without a tire, sending out a shower of sparks",
-   "quelle": "Techno-Science",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFphZzNTUnVIQ2p5Zkhoa2RUd1JldXN1OVhjbERwZkl1OVJQWW90NVhXbFRjdjNCaWl2QlVqYjhpbElUU2MxZmNkZnV3c1lkajFkVFNvckpqUmQ3X3B1UHJZMWhIQ09Sc3hGWHkwV3R0Tllxb21EdVVySG94M3ZlY204RWw?oc=5",
-   "datum": "2026-12-26T08:00:00+00:00",
-   "thema": "Self-driving"
   },
   {
    "titel": "US Passes Tougher AI Chip Export Law After NVIDIA Scandal; China Vows Countermeasures Despite Truce",
@@ -322,26 +534,26 @@
    "thema": "Care and home"
   },
   {
+   "titel": "Tesla Robotaxi drives off with missing tire, raises questions about US self-driving cars",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/us/articles/tesla-robotaxi-drives-off-missing-134900217.html",
+   "datum": "2026-12-26T05:49:00+00:00",
+   "thema": "Self-driving"
+  },
+  {
+   "titel": "Ukrainian soldiers using robots to help save people from front line",
+   "quelle": "The Independent",
+   "link": "https://www.msn.com/en-gb/news/other/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village/ar-AA2klUBf",
+   "datum": "2026-12-26T04:07:30+00:00",
+   "thema": "Care and home"
+  },
+  {
    "titel": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
    "quelle": "Mint",
    "link": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
    "datum": "2026-12-26T03:36:00+00:00",
    "thema": "Data centres",
    "text": "SoftBank has paused plans for an initial public offering of SB Energy Inc., the developer of a data centre campus in Piketon, Ohio, according to Bloomberg. The delay could make funding harder. Per the company's prospectus, SB Energy needs $176 billion for its data centre portfolio and plans to finance around 90% of the Ohio project through debt."
-  },
-  {
-   "titel": "STL Q4 FY26 Earnings Call: Revenue Growth, Margins & AI Data Centre Strategy",
-   "quelle": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMXBlOFFodk5IVzVjMkYxVE9jMmtHQzNNSjR0ZlpHLXJpT3paZmZFSXBJYWZBRWNZSFhNaDNId3phNGJnZ1FWbXQ5MUc3aF9iVDg2WlRwT3RiLUZNOVBsQ2dhYnhLdVlMUWI1WWI5dERZVkp5cS1UXzJialEyNDJuME9YRHFXVGdDY1A5QXV0eUh2M2t6LVE4NXdnTTZpMHEwUTdZY243QmYwZVZOMHBKajczN0oxUlpHeC1QbjRER2pkOGhmTWxDd1hNWmREMDlqZkVEeEh2TDBpRnpyTHd0Vk5XdnVRQUVWRVBSdkRINEFuakk?oc=5",
-   "datum": "2026-12-26T03:11:51+00:00",
-   "thema": "Data centres"
-  },
-  {
-   "titel": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
-   "quelle": "InsideEVs",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5",
-   "datum": "2026-12-26T03:05:43+00:00",
-   "thema": "Self-driving"
   },
   {
    "titel": "Figure Opens The Loop, Where 400 Humanoid Robots Learn to Do Dishes",
@@ -396,6 +608,13 @@
    "thema": "UK"
   },
   {
+   "titel": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law",
+   "quelle": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXhRTjZ6Qzdvak9Nbll2RGU2WGIzU2V1cUlvRU5oVlA2X1UtdklNTmRtdDlNQkszZjZseUxWMW96R2Z4MjV0alY3TExaR19ZU2s3QlZZMG1vbU54ZVVmM1FZVFg3M0w3MHlTUkNpdlNxclVhTTZKeGVuVl9wdjd0RlZDeS1wN2Q1ZEJ4OTFmekpqYXZxVUtMT1hMZ0xLUkxvMUI4?oc=5",
+   "datum": "2026-12-25T20:36:27+00:00",
+   "thema": "Trade"
+  },
+  {
    "titel": "LG Display Real-Face Display for Robots at CES 2027",
    "quelle": "Hardware Busters",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZm1pMkNRTXBiRGxZMkcwTEN1cW9xa0FmbkJhSFJZQjBaOHlmd1RadjVjSjhFNGtwaW4xQ3NTZEl0a1RENHVFaE9RUjBadGtnTFRMRHZhdGNyN0tZdmZ2OGtYdW5mV2hXVURzamV1dzltTXJ5QlZaVnNwNzl0Q1NEMWFNcTE5VTR0?oc=5",
@@ -425,10 +644,24 @@
    "thema": "Robots"
   },
   {
+   "titel": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+   "datum": "2026-12-25T18:18:55+00:00",
+   "thema": "Trade"
+  },
+  {
    "titel": "NEDO Selects Sakana AI for Self-Improving Physical AI",
    "quelle": "Brief IA",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHRrbFJTMjNtMWgxdklJZlktNVVXSzVLZlJaLWVJamp1VVFqVWNraHBsZW8zcHBwTWp1YVQzNnNseXBVVnZxcHZ3MnY5QTk4czZUeVREVFY5d0k3N1BHR3ZHQmk0N2VDQXQtR01RcVY4YWp5RWNHbWV6RHJIWG1MeW50Nzh6VEhfU3o3aUl6T20?oc=5",
    "datum": "2026-12-25T18:04:56+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "XPeng Powertrain Chief Moves Full-Time to Humanoid Robots: Report",
+   "quelle": "Electric Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTY5SmFaS3ROYU83TEd3XzVNSlRwN19GRGNTMkM0RkhmVUpQZFlKRG5YMXhuaFpqZ2NtUGwydW9MRzZoeGQyWklmbWEyc1NpemlibXNudkg2SzlDVDVIbW1fM3JWNWt3cDZ2YzdZOGtDc0hWbXlVWktIS3hQXzNUSlMwZFhGU1NRd25DeG11a3ZZMU1ReXhSak5JRDJOUVozUXc?oc=5",
+   "datum": "2026-12-25T17:57:51+00:00",
    "thema": "Robots"
   },
   {
@@ -439,19 +672,19 @@
    "thema": "Care and home"
   },
   {
-   "titel": "Chery's robot traffic officers go from one crossing to 1,000 orders",
-   "quelle": "autonext",
-   "link": "https://www.autonext.co/news/chery-aimoga-robot-traffic-police-robotaxi",
-   "datum": "2026-12-25T16:01:00+00:00",
-   "thema": "Self-driving"
-  },
-  {
    "titel": "Meet the Europeans who brought data centre plans to a halt in 2026",
    "quelle": "Yahoo News UK",
    "link": "https://uk.news.yahoo.com/meet-europeans-brought-data-centre-060224012.html",
    "datum": "2026-12-25T16:01:00+00:00",
    "thema": "Data centres",
    "text": "The European Data Centre Monitor counted more than 70 projects rejected or restricted from January to April 2026, more than in all of 2025. In France, a court in Grenoble suspended a construction permit for an AI supercomputer in Alixan. In Finland, regulators ordered Google to stop work at two planned sites over alleged forest clearing without assessment."
+  },
+  {
+   "titel": "Chery's robot traffic officers go from one crossing to 1,000 orders",
+   "quelle": "autonext",
+   "link": "https://www.autonext.co/news/chery-aimoga-robot-traffic-police-robotaxi",
+   "datum": "2026-12-25T16:01:00+00:00",
+   "thema": "Self-driving"
   },
   {
    "titel": "SB Energy IPO Delay Puts SoftBank’s Ohio AI Funding to the Test",
@@ -480,13 +713,6 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV0diZEdqbzVPSzVFWmJrbk1hQXVkaU43NFVES3B4NThPVF8zcW4zUmdoQUJQd05DSmZ1NGtjTlF1aE5KaVRtMkZUaEphd29zX2pka25wUkF4UEVfV2EwNlNHNUc2NXcxVjktaW1vaVY4X3NHdFB6dlMzdkZSOGQwNkFHU3lDbVAtd3dmUw?oc=5",
    "datum": "2026-12-25T15:43:24+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "China warns US chip law will cause ‘global economic chaos’",
-   "quelle": "The Telegraph",
-   "link": "https://www.telegraph.co.uk/us/politics/2026/12/25/china-warns-us-chip-law-will-cause-global-economic-chaos/",
-   "datum": "2026-12-25T13:38:00+00:00",
-   "thema": "Trade"
   },
   {
    "titel": "CES 2027 Preview: The Robots, Health Tech and Women to Watch in Las Vegas",
@@ -577,10 +803,10 @@
    "thema": "UK"
   },
   {
-   "titel": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
-   "quelle": "CleanTechnica",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTRuWTBRTUhyREthSDBsLXZSRGZVYmRjSG1ELUJYS0xBd1pBbWtWUDY5SFFnVmdGcW1OeFVrX2VvV2lwMVJwSmdJRHFSVjhPbnFiWmZvQUpEOXNCMGo4akVaQ2F3Q0pleTZXUjdfQ3diSE9jdmRySXQyeWloZGdaM296bWhJeWhkUWJNUXVxdDdGOWVwUnhVbE1neVVhMjdIUmFWWk9Hcw?oc=5",
-   "datum": "2026-12-25T04:34:09+00:00",
+   "titel": "Tesla Robotaxi seen driving without one tyre as sparks fly. Watch video",
+   "quelle": "WION",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUkw2MWRoNlVQTnFEUkF1dmZRcUU2LUlqcGdqUnB3UE5tOUpla2trbzhKTVlXNXRjSXdPZXFocTZlcV9nR0VTMGRjYXRxSGVBSF9tNndwRGhDaEFUOURobXltVklVWlgtWktjMzVEOWVrS09yOHh6RHF5TnRSLVp1cDl3bTZiS19UMkpMQ3E1cmhIazZCV3I2WEQ2NE5panNpai16SHFnOWZpazlNYlZzOXJ5aUpSQ3VfeGVBRk5KUdIBxAFBVV95cUxPOEZiZEFZamY5VHVQU0JBMUZLeDJoZWhEejYtekY0MkFKQ0VQbnVRSlN0N25uN1Z5QkF1dTF3WVRDeE1GbW5RclBlYkhTR2RWNldXOTB2ZmtkdzBQbmxuVDJzMlVrODlPc1lSeWwzVHR2TjYzWldOcHVIYW81UmI5Qm5na3BxckpyWHJ2ZC1PeUZsZS12M1VqWWtIVnBBbUtraUpEWWp1QlRkVk55aTVUbTN0Um5SYjUyV08tRC1aN3NHSGt0?oc=5",
+   "datum": "2026-12-25T05:06:00+00:00",
    "thema": "Self-driving"
   },
   {
@@ -595,7 +821,7 @@
    "quelle": "The Guardian",
    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
    "datum": "2026-12-25T02:28:00+00:00",
-   "thema": "Robots"
+   "thema": "Care and home"
   },
   {
    "titel": "Waymo was upstaged by Tesla's Cybercab in 2026",
@@ -679,14 +905,7 @@
    "thema": "Robots"
   },
   {
-   "titel": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-   "datum": "2026-12-24T17:45:35+00:00",
-   "thema": "Trade"
-  },
-  {
-   "titel": "US Navy shipyard deploys its first ‘Physical AI’ for next-generation shipbuilding",
+   "titel": "HII deploys its first 'Physical AI' for next-gen US Navy vessels",
    "quelle": "Interesting Engineering",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjg5UFNLVzhZVWRoVm5TVFV5Y2hCLTVyNkRfcmd6Ujc3SEwtNGphMXd2bE9DR250QW1uZk9Gd3A2aHFaZDBuM2hTOVd6T0ZfeTRzdk9iaVg0bzFXbzNVdG00SjZzTUw0a2pFQ2owcHIwNFhKMHhQYVRudFdFRzdaVV9Cc2JXQQ?oc=5",
    "datum": "2026-12-24T17:22:00+00:00",
@@ -712,13 +931,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORy1fZ3VzQ00zRmxNbXlILU9sM1cxV0ZFZ0pCMEhqamdKaUIyeGtTNzlXMFJxUVNfaXpMYXRUZTJQSkdLRmhNZmUzTDRyMm55YmlQVXVaWmsxbzNXdktMWHpMekhzNmZmaVl5RjdvdkswaDFDNDZNbFZxWTRqOE5SSFQtUkp0a2xndUZYTTZEYXR3QklxeGlORlF5bnZRY1phX1doUVZyZnlHQ2pGdkFrUm0tZzhTMEZzTXRlZA?oc=5",
    "datum": "2026-12-24T17:00:19+00:00",
    "thema": "Robots"
-  },
-  {
-   "titel": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing",
-   "quelle": "Futurism",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWElTOGIyS0tBcGl0SjVtd1E2Y3FGTXZPTFVaWm9KVTdHUWpYVDdCRjdZTkhsazN5MFZYX0RRMFdJMS1vUmdoZWRHNGMtdmdYamU5T2o3WGdtRjNEc3JlNjQyT20xcUN4SkpleGVtcUJUbmQyNFdHR2N2RFpSQ3VmVQ?oc=5",
-   "datum": "2026-12-24T16:56:15+00:00",
-   "thema": "Self-driving"
   },
   {
    "titel": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock",
@@ -765,13 +977,6 @@
    "thema": "Trade"
   },
   {
-   "titel": "Trump says he will sign bill limiting China's access to advanced chips",
-   "quelle": "STV News",
-   "link": "https://news.stv.tv/world/trump-says-he-will-sign-bill-limiting-chinas-access-to-advanced-chips",
-   "datum": "2026-12-24T13:19:00+00:00",
-   "thema": "Trade"
-  },
-  {
    "titel": "Why China’s Nvidia Ban Is a Myth",
    "quelle": "The National Interest",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42bndXU2U3Qk1IZnRaX1BNSlA0OFRYbXFTUkNSbm1MdWQtVHJDQk1OQi1GOExPUkNzTWpnZXNQVVBRZ0R2dGpnSlg0eFU4dGFwTnY2eTVpX2dJbi1iM2Fwd0tGQjk1SEtka25wcnhqc3AtcVE5YUlMSWM1T1dwMEU?oc=5",
@@ -808,6 +1013,13 @@
    "text": "A surgeon trained on Merseyside performed colon cancer surgery on a patient in India from a console in Switzerland. The operation, on 2 December, took two and a half hours. Some of the 1,800 delegates watching in St Gallen initially thought it was an AI gimmick. The control delay was less than 200 milliseconds."
   },
   {
+   "titel": "Tesla in Talks to Bring Robotaxis to Hamburg, City’s Transport Chief Says",
+   "quelle": "Electric Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSlJUNUJqbHpfTFBiajhKOWJYSjRVbURPMktDMUFvNUhQa2ZseVRCamtYb3l2NmluMU9fVzRpUmhSVUxlM2duSWgta1g5RW4wMkJCWTRNOHFQbHVrTVNDZDhuVEhEWlJBeHpRYzVjV1BiZGtCSEtFVmtoZmtsMXV0MUVzbXNTbVlIbFpyMHBSSlkxb0U0ZGR3RUhmUG5kSmdZNXdWNDVScGhIc1k?oc=5",
+   "datum": "2026-12-24T10:00:56+00:00",
+   "thema": "Self-driving"
+  },
+  {
    "titel": "Argentina passes 'Super Rigi' incentives bill for AI data centre investment",
    "quelle": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRuTFRaSndNMVJ3U0J6cnhWVVd0OHhLTm9PbC1zcWxDN3dhODhVb1h1eVFaMGYtOGUzVVVjeXh6N1dmNzRLWFc3WjVfTDhjRFhfbEE1ZEhGREpSd0VJZmVyNVdYOU9xenFLUEdDTml3ZGt4WldEVmNKLU9FY3ZldEZZbFgwd0FDR2Z5bVpjUnFtSjY4SnJBSFY4NWo4bXNyZFVQZGtZT0JsR21TQ1lJRzlhSmU1R3M?oc=5",
@@ -834,6 +1046,13 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZbnNTZ0ZDZmNvLWVBS3ZWeVpkV28ybGlyWHBTYncxUnB5MW5ST2k4T3VTdV9vOFVxdUZaazJmVXB1WVRfMzcxUUhRNHZYRmxGeHVBVEpVYkxtQUd3RkNGRXFwRDFLMko4aGFmRnpSQklDSXAwZ0YzVlptUkc?oc=5",
    "datum": "2026-12-24T08:20:44+00:00",
    "thema": "UK"
+  },
+  {
+   "titel": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "quelle": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
+   "datum": "2026-12-24T08:03:00+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Congress' New Chip Control Restrictions Could Drive A Deeper Wedge Between Washington And Its Allies",
@@ -884,11 +1103,11 @@
    "text": "Renesas Electronics said it will work with Tokyo-based robotics startup Atom to develop semiconductors for humanoid robots. Renesas will supply chips for motor control and sensor signal processing. Atom aims to produce 200 humanoids in fiscal 2027, 10,000 in fiscal 2030 and one million in fiscal 2040. Renesas also plans to use Atom's robots at its chip plants."
   },
   {
-   "titel": "Physical AI device shipments set to climb as CES 2027 shifts focus to commercialization",
-   "quelle": "digitimes",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTJ5M3BjNk1jSEc2WGZTLWZRVDNPNjBBQVpCazFpbGdIcVFfaVdFWHp3SWotOGpMRWlQd2dDTm92a0JrT3gyODVYem43V2t4Smk0NGtkb0JVMTdMNFpjWWhzVFJKcmVVZlU4TzdkNGpGczAtQmhwTFphOExUYkVNR2tKR0pGYnNjZEx0djdSWmxjb2R4MlE?oc=5",
-   "datum": "2026-12-23T23:57:58+00:00",
-   "thema": "Robots"
+   "titel": "Is this the end for Nvidia in China?",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXM1N2Y3WmRhMHgzeGs2YzdtTUZqN2lYazNqaEZiLW9HOFRhVnhXRzdtSHBEWlZNdzhUYzdmOGtRZ0FOajBHVll5aEFUbmpVb0pTZzZFYlUyMG13eFljdDdERVhUU2xvV25kdGR3MlFFbXVNaVFEbk4tOVpxVVlPWkRUQlE?oc=5",
+   "datum": "2026-12-24T01:05:52+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Sharon AI’s spin-off targets 80MW AI data centre at former Albury paper mill",
@@ -920,11 +1139,11 @@
    "thema": "Self-driving"
   },
   {
-   "titel": "Tariffs, AI, Humanoid Robots: 8 Questions for Manufacturing in 2027",
-   "quelle": "IndustryWeek",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQk9WWUY5SU1Dd211RkFzZmo5QmY5YlNZRXpqYXNwQUU2aVF2Rk1sX1IwTFZqbTVpQmxyblFUem9SZ1UybGRLMHo2MG1xWUtlMGtJdGJ2RWllbGpoWGFjdFNiMFNpblQ1QlAwRGV2SGFUUUcyZzZsY21QcVpqbFhvR1Yxal9tdUhfVUN5cS1YNFR0dDVLYkJkZGdONDVZbUFTZDNOSDBZVDYwbkdxZ28wMFdwTnc5b3R4SDhCX3NnYjZoaG1tUkZkWFpWbFdwb0lZU2VhZFg0ejVRbExwMzlqcFhTWlM?oc=5",
-   "datum": "2026-12-23T22:08:06+00:00",
-   "thema": "Robots"
+   "titel": "Trump signals growing willingness to veto AI chip export controls to China",
+   "quelle": "Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+   "datum": "2026-12-23T22:03:28+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Sovereign Green Compute: 1.2GW AI Data Centre Campus Planned Near Geraldton, Australia",
@@ -958,7 +1177,7 @@
   {
    "titel": "Tesla delivers first Cybercab to private customer as it eyes wider Robotaxi rollout",
    "quelle": "Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQUVmVEpLMmpZZGgzQzNVYm1JaC1SS0ZoM1FBWXJJYzZya2VELWFKUE91WlFTMmE2WllUckVibE1fYkpVaHhnV2VRNllESG01UFpzZWJqMXBsZVZEWENBb29aOVA4dDZRT19pempEV09HOVNGaFZ3OHhoUUxWOENiT3FMYl8yZTlXalVsTHNBbDN3TDE5dnh6dnpVX1gzU2dKd2MzS190ZGVIYUl6MWtvU09kMk10azhpWmdyamg1dkZRcHZlZ2Jv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQUVmVEpLMmpZZGgzQzNVYm1JaC1SS0ZoM1FBWXJJYzZya2VELWFKUE91WlFTMmE2WllUckVibE1fYkpVaHhnV2VRNllESG01UFpzZWJqMXBsZVZEWENBb29aOVA4dDZRT19pempEV09HOVNGaFZ3OHhoUUxWOENiT3FMYl8yZTlXalVsTHNBbDN3TDE5dnh6dnpVX1gzU2dKd2MzS190ZGVIYUl6MWtvU09kMk10azhpWmdyamg1dkZRcHZlZ2Jv0gHMAUFVX3lxTE9JeTJyWEhwLVc1MW54WWlzSVk3dTlFRWpmZ3JldDZZa3liZmpUbkdadjBvZ205QTdGR3VnckdSX0xlVl9RZmgtRTFQZ2dYbDFDNWU1cnJQMVAwaUFUZjhsWjEyTXBIQUFtUDFxSURsZ05DWFkwUzE5a2RDREZVbzVNeTMzeml5TTY0OEEtTlk2Q1lDcWRIR1IydHFRWFNWbVk4bGtWQmVCa3hzM1owdGExT0k2c1VucjlPTDM5UnYxcFBFTk5Fd21YSHZpQw?oc=5",
    "datum": "2026-12-23T20:10:33+00:00",
    "thema": "Self-driving"
   },
@@ -970,25 +1189,11 @@
    "thema": "Self-driving"
   },
   {
-   "titel": "BlackBerry Is Quietly Becoming A Physical AI Winner (NYSE:BB)",
-   "quelle": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFBGcjJyRGwzbmNtZXZmdGdOVnFCYzRRaGZ2SGFWcC1QcUhldEtJVGQtQW1WMXhhcEc2TkhwVFZJcjRNdU93RDZuTDduLW4yU2pOay1wM1JTTklSRkI2amp5NzF3SUR4Y3hMNVFZZEtrZzFlLXFEMFFmUzBCbVZGNGZlMkpsV0YxcnAtT0ppd2FtTC1naDRz?oc=5",
-   "datum": "2026-12-23T18:48:38+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Germany grants Verne permit for Level 4 robotaxi tests",
    "quelle": "Digital Watch Observatory",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN25KVEZvS05SS052eVlxNmlTNzRRcWJOeUFkY20xZFpjdGVPdE56eHBubkJDUWxaN2dERDkxYnlFRHNBcXVuVFNnOFR2TDRYU2tHTmczeFZwdW9PT25iZm52YV9iOWUxU1pibGFEYVktV2EyQnNVcTVR?oc=5",
    "datum": "2026-12-23T18:04:23+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "Trump: Tighter AI chip export controls on China will cause ‘trade war’ or ‘worse’",
-   "quelle": "MS NOW",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVhscUJOM204aEhCVFp0cGlXNU1sUy1oTWpSTHA3bzMxdWoyQ2FzaFcxdGJfS0R6NjJkLUFEMHdxT2VCNndvYThSZmYtWnpZcEpxdVBDajhLYldPLWRKT0xmNA?oc=5",
-   "datum": "2026-12-23T17:31:24+00:00",
-   "thema": "Trade"
   },
   {
    "titel": "Uber Eyes Berlin Robotaxi Expansion in Early 2027",
@@ -1005,17 +1210,17 @@
    "thema": "Trade"
   },
   {
+   "titel": "Grid offer pause leaves Scottish data centre plans in the dark",
+   "quelle": "Resultsense",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMDdFWGN0MkMxUGQyUktkQnlxUjdKTjRxdDJKOHJIUVpXQ0lFWFpOT1ZVZUhOZXpQNTZrdnItS1JSaGIxTzNmSWlHUE5YSmpndlFHajVhb2JBWnREdHVlcXJHMGctSS16LXZLZEd4MG1VZjA3QXAyT1dDdnZEWEktSlk0UklTNTY1dWdFTA?oc=5",
+   "datum": "2026-12-23T16:12:16+00:00",
+   "thema": "UK"
+  },
+  {
    "titel": "Physical AI ambitions outpace manufacturing readiness",
    "quelle": "TechTarget",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUJNN2Z5NzlPaE9HX3lQTVBQR2Nyd0FXeWNqTVBxdEM5RklNbnBTQTFoVlotOG53MTRhMVBOU1ZrVGU1eGFaaHBMa01ZVHM3cHc0M0JJc05GVk5GeVFjYjZuRlFuSkQtemhHakxraU1sZUo5Wk5PZzVYYzkxYW5HV1ctX0loVDlQMThReWstUEdER3pwTUZOTw?oc=5",
    "datum": "2026-12-23T16:09:22+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "China’s robot takeover",
-   "quelle": "Financial Times",
-   "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-   "datum": "2026-12-23T16:00:00+00:00",
    "thema": "Robots"
   },
   {
@@ -1024,6 +1229,13 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlFCM0U1OWFLcWpIVU5CSEZOZ2wtS2xENzZjTjNfYm5SdVdYb3EycVJDWjRPc0dEQjh6cVpXOTNYdWxyRkJ2T1BobnNzZjZ3Zy1rN0xNbFczNm02U1JBV2ZNZHFPYjZ3OTNGb3Mya21PV3I1LWZ0cFdQQTlWdTdHWDljb05KazFVbEQxRHpWSWhCLU5NWDMzOWNNTmNiSVBK?oc=5",
    "datum": "2026-12-23T15:54:36+00:00",
    "thema": "UK"
+  },
+  {
+   "titel": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
+   "quelle": "Tech.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5",
+   "datum": "2026-12-23T14:50:22+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "UK project targets robotic harvesting of on-the-vine tomatoes",
@@ -1040,6 +1252,13 @@
    "thema": "Care and home"
   },
   {
+   "titel": "At NeurIPS 2026, Intel Demonstrates Scalable Physical AI with Autonomous Robot Recovery",
+   "quelle": "Intel",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2dHY1JOZk9rZjc5WjhOZnJlSHlQd21QaVh2WjJQT3BEU3hWcG1yYU9ISnlQMmxCeW5tZTlfSG5FMTB5QUV4eFdueTF0bjNmN1FzWVdKQ3RhVmkxMjNfV2VSTWpGVjFBeTBuQVRhd0JyNVRKWjZ2SWdhTy13MmZZeUFNQm12RzBpUTNiVDNCcFFmSGZDRlFqTG5lV0JKUTNvRlltODBmNFFyeVM4bVNEM3lTWjRBbjQ?oc=5",
+   "datum": "2026-12-23T14:03:36+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Major data centre planned at Mwyndy Cross to boost digital capacity",
    "quelle": "Herald.Wales",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTFyb0pBaUpwV1I5ckFWVHdHMkNKOEp2VUJzcm50Slc2NmZxXzREMm5lUHprTXBkbjZIcUNxMnpZQjg1Ulg1UllKaEJjYk1hZ1pSLThoYkhodXRBdGJnMXFnTUlJMW9aZTB2YlRVWkY5WFVNZnl0X3pNTDJWVTREdkpoS3FXZDJsZnRGRXpvSDZPLUMyZDFTdTdpMi11WEhpXzdzT1dTM1RiV2NIbDEyVXhWRWFWS3dmNG1R?oc=5",
@@ -1047,11 +1266,18 @@
    "thema": "UK"
   },
   {
-   "titel": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjJPLU51d3JfTFRWa1J3STRhNFVDelFwdENJcXBSbjljVHAzRXRXV2F2UEFoR2NmU1ZIeVd5bkNFWEVpcUw4blZFdTA4TWlWVGthQkJNMm81RlAySjNKdmhTVUE0enVPZ0tmRHR4cm1jT1lRbmN4ck0tMmNGMnlGdGxXT1U3eDTSAYwBQVVfeXFMUEs5TkNfb3JYNEh4TmxzTjhDWDhuV2l3Yi1zLTRJSVlUVkJrc0VwZjVYS2RXVFJzOFNyVGVORFNlZEpKQ2NnN0lReFpNLVkxQ29YVmsyNlI1NU9ZaWFJREpaR2tVZWxRc1drX1NscVpyQllTNUNSdll5SHpGdm9zOEZ3SjF2ckJtTDdsMjc?oc=5",
-   "datum": "2026-12-23T11:12:49+00:00",
-   "thema": "Trade"
+   "titel": "Bell Canada completes $30M land purchase for next phase of AI data centre near Regina",
+   "quelle": "Regina Leader-Post",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU93R282eGc3ZVFSRWZHTjRJVXBwYzduS0ZiZk0teTVqcGEtRlp1NExPR21jVnVNU1pyQVI5Q0xqVVRHOFRUc3BnOVdoeHNBZ3dYek1reFRDcGtYNWQ4MEY4YmRrOGlpUFctV2FTQ2c5Qy1hQk1zUjNua0hoYU9BamI1OGZLdHdvdHBXQUJlcE8wQ1dPOUVHX1J1Q1V0QmluTGZ3VkZzSW16di1SODYtelFTQQ?oc=5",
+   "datum": "2026-12-23T12:00:00+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+   "quelle": "EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5",
+   "datum": "2026-12-23T11:18:16+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "John Swinney responds to Larbert AI data centre campaigners",
@@ -1062,11 +1288,11 @@
    "text": "First Minister John Swinney has replied to Larbert campaigners despite a Scottish Government request to stop corresponding about a proposed AI data centre. In his letter, Swinney said he is unable to meet the community or other parties about the development, citing the Scottish Ministerial Code. A resident called the reply an unfair playing field."
   },
   {
-   "titel": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "quelle": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "datum": "2026-12-23T04:36:00+00:00",
-   "thema": "UK"
+   "titel": "Physical AI Needs a Neuromorphic Path from Sensor to Silicon",
+   "quelle": "EE Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGgyV3FuZDFsXzM5OWRqZHpQdEZqaXVpTkJtQVlmRHNnWDZJYXV2Vk9MUzFpOUdncEJsX0lhR19GeFdKRXlpYXhUbDZWWnNUVUNYcHM2WG5sNGxsTnRKUW1FN0lvUWhaQjYzbExNMWI5Ri1pUUNhTmJrMjNseHo1aHRVYnJONk1RMEVVQTlR?oc=5",
+   "datum": "2026-12-23T08:00:00+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
@@ -1116,6 +1342,13 @@
    "text": "Figure has built The Loop, a research facility where 400 humanoid robots wash dishes and load dishwashers. Every five minutes the robots upload data on their attempts, which Figure uses to fine-tune its AI models. Updated instructions return to the fleet wirelessly. Figure says the facility studies real-world reinforcement learning. No performance or success-rate figures have been reported yet."
   },
   {
+   "titel": "Trump says he’s undecided on AI chip export restrictions passed by Congress",
+   "quelle": "Politico",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
+   "datum": "2026-12-23T03:18:00+00:00",
+   "thema": "Trade"
+  },
+  {
    "titel": "DC council committee deadlocks on robotaxi bill, stalling Waymo’s commercial plans",
    "quelle": "Crypto Briefing",
    "link": "https://cryptobriefing.com/dc-council-committee-deadlocks-robotaxi-bill/",
@@ -1155,20 +1388,6 @@
    "text": "The Institute for Public Policy Research (IPPR) says AI-driven job losses could cut wages and salaries by 8.5 per cent of GDP over the next decade. This could leave a £110bn-a-year gap in UK Government finances by 2036-37, according to its latest research. William Ellis, senior economist at the IPPR, said white-collar administration roles are among those most at risk."
   },
   {
-   "titel": "2027 equities outlook: How to avoid AI concentration?",
-   "quelle": "Citywire",
-   "link": "https://citywire.com/selector/news/2027-equities-outlook-how-to-avoid-ai-concentration/a2506149?page=2",
-   "datum": "2026-12-23T00:52:00+00:00",
-   "thema": "Data centres"
-  },
-  {
-   "titel": "What a new bill to restrict AI chip exports means for the U.S. and China",
-   "quelle": "PBS",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemRGdHc3QW5SUW9QQWVkX1RFOUNWbFd1R3AybDA2RmNJMkFWSXRFLWsyODFXbDJYY2k4dmxlbkRiekRrT2ZvaDY4MTZlaXhXd1dWUFZyb3hEY0dnVFowLVdvbDFETXFYMnV0bm9WUVVxMl8yN2VSSWNCVS1ycjI1VDlfYmxmVnBEcWw4aHgxRVFzU3pJamVQblFHUGlEZVhyRGIwYVE0MjM?oc=5",
-   "datum": "2026-12-22T23:45:05+00:00",
-   "thema": "Trade"
-  },
-  {
    "titel": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
    "quelle": "AP News",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
@@ -1183,18 +1402,18 @@
    "thema": "UK"
   },
   {
+   "titel": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBSUmI0T3RXV0FRTkcxY3U5N2tOS01ObVdyUnhFTjktdFZiV0ZvYzRtNVg3VjBMamV5MUlqOHYtQk1HaFM0VzR4ci1vQnE3VnRMN21hSGw3SmswQnhoMUhCMXVremM5ZE9wbUtWcWF4TVBRMHVEaWdhWjc0VVZ6XzNKb0diN1hrZUU4Z1dMT1JaZmVOeGJYUVFB?oc=5",
+   "datum": "2026-12-22T21:03:08+00:00",
+   "thema": "Trade"
+  },
+  {
    "titel": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
    "quelle": "Not a Tesla App",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGpUYzNVTXNvRXBiTC1JSS1pajZLSkxZRVNHMGtCX09YN2x5SFIyTTJLbGhjZTRmb0lPLVRDLThXM2FiVmtqS2NJN2RyOWpKUDBwc2NGVFYyVk02cFlpQnYyWV9iMGxoYndSbUVHNDdJdEdvaTlOSElLV2hNSUt1Mm5oYTlnaW1oUnY1OGFCZUphcXRIb3c?oc=5",
    "datum": "2026-12-22T20:26:00+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlrT20xSVh0Z2FudlZWRDZoc0Nmd3hvVXI5ckpacVhvckZ1clU3ZUt5SzBLR1FHNlJRMUZ6Zm5TdkJmdl9Fc0VJb3E0SmFsVUhPZUNJeWNzbk9KemNpaTBhR3VGOWNEZDhvZDZEX3c4dG1Idy1CUy1xaUJoS28wNjRxWFhVeWN1T1RiaENBcFRFYmZGWU1MZ0dLYllpdw?oc=5",
-   "datum": "2026-12-22T19:49:15+00:00",
-   "thema": "Trade"
   },
   {
    "titel": "Nova Scotia approves EverWind's backup power plan at its $10-billion AI data centre",
@@ -1205,9 +1424,9 @@
   },
   {
    "titel": "No site approved for AI data centre in Manang, Mustang: Nepal PMO",
-   "quelle": "Lokmat Times",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGJHS2g2SllxYWJCZDdHVnp1elo4cS1QZ3JtMlk5OXlXY3h1Yk5UT0xZdVFSNW9uNEJkc0dodXdscUh4cU04eTZHS1hKOUY5R1NxRXp2UTRWM29BQnFYblZQd2lBdTV6NTVRQTlmTWllVC1TVkhIVzcyd3c4dlJHc2VMemFCV3o5UkN5aEozWmdDM0tmSi01OVRfS3dTdGV4VDBraFdTR1B3TFdtOGhSaUhNeDBwQdIBuwFBVV95cUxOT0RrazNkQm1BVnl0Q1N6amljNnRiXzEzazBSNmp3V05Ody1ldXloc3NuckVkTDJsWEx4UWJILXpqNnhZMmtVSE9kOWhqSXFiTVlIczY4a0t0MXBZWHU1SzhrZktxX3RkQ0V3OFlDU1RiVTZMWHRhRHM2Q3kxbkhGRVpDTGZ0cDd2cFpIYnFJTmdzWnhpWHdtMEp1MnA3VThweUZRMkc5VXdLS1NHVjdleTV1NkxacEx6SjNn?oc=5",
-   "datum": "2026-12-22T19:25:18+00:00",
+   "quelle": "ANI News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWNjQzBmTGIyMVVBQVlFLU84UTFzbEhVdk9NN182dVlsNnliaUhwNE5vWVNRQkZ1ZlFJTWJqMTJGV2FVeHIwU2Y1ME1INUc1SjN2UnhiT25tSElfZ0dBejlLRm9aNzlPZ2xoRm5PNEgxd2dEVXJTTG5VT2gwSW1IcTJMdG85eGZvTXptcFdWcTlBejhQcVJxbVE1WGE0RU9xUkNmYi1paVUtQ0JSN28waVhRTDhsek8y?oc=5",
+   "datum": "2026-12-22T19:25:00+00:00",
    "thema": "Data centres"
   },
   {
@@ -1232,18 +1451,18 @@
    "thema": "UK"
   },
   {
-   "titel": "How the US Is Tightening Its Squeeze on China’s Chip Access",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYy1Za2I0clFubnhiMDBwNWN4QUVzOFF2WkdrRF9ZUzlTMnJkVnd1UHdjXzBnc19ySFBRbnNHZjlPZmlDb1ZQTUo4akV3ckVNcXR2cE8zTXdDal9FdVpDbkVCT1UySlRfcGVYVF9UbFlHcWhzNGpFOTFfRVF4aG84MzBReVVMa0pSV1NSZ3oxbFJMUWNvelA4NVVRZHpxWjhLUXdNaEhBT2VucUxrZmdCTlEzQzlTc2dWRWRMUVRGOUZxRlk?oc=5",
-   "datum": "2026-12-22T18:42:57+00:00",
-   "thema": "Trade"
-  },
-  {
    "titel": "Otech launches 'Farq' data centre in Nizwa",
    "quelle": "Oman Observer",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUpBdjFZMmRsdzZYS19HcVNNNkdDQ1gxQk5lRWFQS0NFZHltZ3h0d1pHUlVLN2xrYldQUHlaZlVKLW9Tbko1eXdINl9hRVRXV1BVQTI2OV92VWNvbHkyRXVaTnlycGxxUkNoSm1BNm9OWXF1WHFLUzlnaGxKdl9IM1R0bUo4bEtfaUd6UE5vaFhLWnfSAVpBVV95cUxON0JxVWY3Z1Rfc1paRjF0VGFoSTZWdXZlN2UyYTFFT2dhTlA0NGllU3dvYUdnZjdfOGs0N2xWOXJZWV9sRHFlVDlqWlpjWWhXM0NOQjZOZkxySEE?oc=5",
    "datum": "2026-12-22T18:30:07+00:00",
    "thema": "Data centres"
+  },
+  {
+   "titel": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlrT20xSVh0Z2FudlZWRDZoc0Nmd3hvVXI5ckpacVhvckZ1clU3ZUt5SzBLR1FHNlJRMUZ6Zm5TdkJmdl9Fc0VJb3E0SmFsVUhPZUNJeWNzbk9KemNpaTBhR3VGOWNEZDhvZDZEX3c4dG1Idy1CUy1xaUJoS28wNjRxWFhVeWN1T1RiaENBcFRFYmZGWU1MZ0dLYllpdw?oc=5",
+   "datum": "2026-12-22T18:24:00+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Waymo and Tesla ramp up robotaxi expansion in 2026: what to know",
@@ -1258,6 +1477,13 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0dVQzFuZnBKNGQxVXZHeS1qX3ZQc0Z6ZklsbnJLS1BFX0FWTW5BTVJLMlV1czAwQ2dGT2hPS3c4cnRFckZpbW5STjlMemhMSnpQTnVZTmtNN0lob3pzQTJ0NUR4Qk8wX1EwQVpIN3hOSHVyMm5Hb21vbGFwTnRRb3RQS1MzS21FUUl0SEFabjhTakRuSlRuOS0zZWlzYUZiUEtB?oc=5",
    "datum": "2026-12-22T17:58:08+00:00",
    "thema": "Data centres"
+  },
+  {
+   "titel": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaHZrYk04MkttY0Q5LVZlcWJrSHhDcTliZUFVVmhndjRjVkpvTGFIcHBKZ2ZnQXdJRU5rSmIyb2Z3UlpxTkpSSEx2TmZlQVZaWFEtVjlnQVZxUHRqbVNSbkpfVGt2YWd2OGhPZjRsaHPSAXZBVV95cUxPa0dVcFljR1RXc3B0UTAzeUxZTGNta2h5N19JQzMySlV1MGx2UkdHaTRYUlJTN1dZYzNUNW9vSzZMX2NjaFc0Slk1VUY2UFlGb1poVU5ydzZGdnZYREJfaTJSdmE4R1lWRng3clRTcE1paDhKeEhR?oc=5",
+   "datum": "2026-12-22T17:35:12+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Roey Tzezana Predicts Home Robots in Israel by 2030",
@@ -1288,13 +1514,6 @@
    "thema": "UK"
   },
   {
-   "titel": "Where Could Humanoid Robots Earn Their Keep in Commercial Buildings?",
-   "quelle": "Buildings",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUF1cDJaSUk2d0U2MU5xc0Rad3cxZDc1bjczLTBfUGVxVWRaai1FWVhLWkpmRHcxblpoMGRpZENHQ1hDOW1IbTZad2txTUtxeGpmT3ctZDBWb3o1dXRZOHJfaFdiOWxUMUlFckZLa2RURXpxc3lTdG0teTdLclYwMHhNVkNXUnJpZzNBdUdDeEVzVy16aEN4aXlGbUFDR3FVS2tPdGFTZ2l4NzF3QkhoOFJXUjV6eExxcWNHVTVzbG02YndJ?oc=5",
-   "datum": "2026-12-22T16:19:15+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "PJM Watchdog Calls for Data Center Halt as Gap Hits 16.3 GW",
    "quelle": "shattered.io",
    "link": "https://shattered.io/pjm-watchdog-halt-data-center-hookups-16-3-gw-shortfall-dec-23/",
@@ -1317,17 +1536,10 @@
    "thema": "Robots"
   },
   {
-   "titel": "Aptiv Adds Jetson Linux Packages and Channel Program for Physical AI",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVQ4TWR6Y3ZzZmJRdHR0VzNsMTA0ZzVQM0ZCWEhUN0RwTll2b1JLMEpPR3VRY0pUdmxlSGotYXhocEtHOTZ4TTNneXhDTkZMcTVqRGpHR3pmU09VZHdSRTNnc0QyMlpRajJfcHNCWW8yY2dMR3hfWGZiQVNBVm5VN3ZGVEtwOS1Qa1czZ1l4MWR3akhD?oc=5",
-   "datum": "2026-12-22T13:31:07+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Tesla's Wild 2026: Robotaxi Surge, SpaceX Merger Collapse and a Flying Roadster",
-   "quelle": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBucEQ3M3ZZWnJHY2c0M0RyNklhTk5BaWVuSkw4VXdEajE5MTBMUmZ5eHZjN2hZMzZjSExWaW1Nb1hBaEFGN29SYktjZG5lLUJjZzliVGpMaHFaX1hHUXlmWkZOV1NlVDdESWcwYTJ0VEliSjh3Unc?oc=5",
-   "datum": "2026-12-22T11:25:00+00:00",
+   "titel": "New York City Launches Robotaxi Task Force, Strengthens Autonomous Vehicle Testing Rules",
+   "quelle": "Program Business",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2ZkUmRVS0VhbUtDWDlZMUdUeTNrS1ZVdDRNQm0xLVI1ZGR1OHlaMVM0c2VtaVZWV0RKaFBMYzJaQWk1dDM1S2VtMDhEdWtLb2JyZkxqWmJQRWhpMktrTW44NF9Ea25ucE9yWXJXdENDN0tIYkVQOVJCNkZ0bHpqZlNYOHpZbUJxZnNxQVJOLVRLQXVfVDN1Qms0N1dzZ2pSWVpodUQ4T1ppU20teVBXU2VwV01CQWJRbndLR1h3?oc=5",
+   "datum": "2026-12-22T14:08:54+00:00",
    "thema": "Self-driving"
   },
   {
@@ -1351,6 +1563,13 @@
    "datum": "2026-12-22T09:01:00+00:00",
    "thema": "Care and home",
    "text": "A viral video shows a purported housekeeping robot moving erratically indoors, making kicking movements while a man tries to restrain it. RT shared the footage on X on 21 December 2026, describing the machine as a housekeeper and claiming it damaged objects. IBTimes UK could not verify the footage, its location or whether a genuine malfunction occurred."
+  },
+  {
+   "titel": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
+   "quelle": "YourStory.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWl6VFlhNjdWZVYzaUlnWUJjQ3lzVW5Qd0JDVkJHTVBxMlBadUlodzZjYnB1aVVGN2JMQXlzeEJUWUpEVXl6dngtUmdiTkc2YXQtYjM5N2JCc0trV25vUVBFX2J0WUF1ZDRjczVKSEk0Q2FnNTNxMmx2OHpOQnZ3b3dEdk45NlE5cGVaUVVR?oc=5",
+   "datum": "2026-12-22T07:59:14+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Data centre giants revolt against Britain’s power grid crackdown",
@@ -1380,6 +1599,13 @@
    "datum": "2026-12-22T04:53:00+00:00",
    "thema": "Trade",
    "text": "A White House task force on artificial intelligence has issued a 19-page legal memorandum listing existing federal laws that can be enforced against AI risks. The document, written by Andrew Ferguson, chairman of the Federal Trade Commission, covers harms to children, fraud, cyberattacks and threats to national security. It allows that new powers may be needed in a transition period."
+  },
+  {
+   "titel": "SoftBank Begins Testing Humanoid Robots for Construction Flooring",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlJZbkY5LVRFand2WTVKbmRmRzgwMU9wWmxJSU1FZlhaNmVfUmdOMTBvbEg2UloxY2NhM3NPN09VWnA0UGFoUkdXMlhhLTlPcTl6bmtudnEyMjFVTDJDTVk1N2hjQmduUWJ5TUV5MGgzMlFrTzBTRmFFRTB1cTVBQlhBREpmdTdySExzTDlXSlk?oc=5",
+   "datum": "2026-12-22T04:49:06+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Huang Vows To Be ‘Better Leader’ as New Bill Risks Nvidia’s Chip Dominance",
@@ -1442,6 +1668,13 @@
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
    "datum": "2026-12-21T23:30:46+00:00",
+   "thema": "Trade"
+  },
+  {
+   "titel": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+   "quelle": "PBS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM?oc=5",
+   "datum": "2026-12-21T23:05:28+00:00",
    "thema": "Trade"
   },
   {
@@ -1544,163 +1777,10 @@
    "thema": "Data centres"
   },
   {
-   "titel": "House unanimously passes law to help block AI chip access for China",
-   "quelle": "upi",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2NIc3NLYVJJSG9wN1pCelUtTzZfRFFWY2hmSnBSbUo3ZWxYQWRTUWFOOS1hNEhsbUJVX1hUQmpBdGJuY0V0YU8tbWNTeE04UjRJUGlZRWFUSWN2dGRhblVKcU5zU2otbENzZVZ1STB6TnBxT1RhbzhBcS1HMERYaDU1R29HYnVOSFhRTE5WNWJYTF9mdktjZ3loTTNWcWNYYS13dzRTTFVYOS1aaXptSlp1cFJHaUHSAbwBQVVfeXFMUFBpbk8wV25BNjM3VDA3cTBjWEQ2SlowRWFFTElrbk4wUDJTY2dQc21fUEs0VWU3QkZDUlRxMG91RXRkaG42cHpPX3oxS2pvNzM3OXlVTDZEVGc3TEtQVnFBNmVSc0pUektQZFlPN0ptY1dYZXNGMFo3eVZEV1lneDVTdk1obk8tWE40Y2ExOFpUd0RhVV9xNUpTaWxNUmdnbGlfRnJFMzk5RW8xODN6dHR6MXNLbnByVkhBTDU?oc=5",
-   "datum": "2026-12-21T15:34:36+00:00",
-   "thema": "Trade"
-  },
-  {
-   "titel": "Charlton Gateway data centre scheme submitted for planning approval in Greenwich",
-   "quelle": "Data Centre Solutions",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelFpSW1MeVJpenRZcnk2S1hkN2RPN0t0Sk5YT3pMZGNvQm1TNmVGNzFOUFdkUXcxSjYyNTRFVVpiRWd1SS1lNzhkRWFCOUxHalNlbGpySzFWbkgxbS1PQjFfeHdVQVNiNENqZXk1ZHdrSzNSUnh2MjJubjNyZmlndlFNdko5VzNCSTNyazl2M2lZT3U0b3dGZ1RnZ3RjV05hWkxYVF9pamQtLWJZU0dWR3d0UWtIT2I2cVhRVA?oc=5",
-   "datum": "2026-12-21T14:26:23+00:00",
-   "thema": "UK"
-  },
-  {
-   "titel": "OKA Unveils Mori, an AI-Powered Home Robot Designed to Bring Nature Into Everyday Life",
-   "quelle": "AndroidGuys",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUF2aTBBU0VPekpTTUp1TXlvS1hyZ3lXTlZZLXdQZk1XYXBUVnl3WENMcnB1MnpRWTBYUXN5dHlEVndkSUZ6elpWWU1Ld1FWdVhrQ0tjVHdLZEhQSW41aTRpdDE0V1FmVzZzWXFBMTFWekxfOGtLTzdhaWdERGEweEx2QXBRaS01Zk1yOGJxempLa0lDOXY3YS1ZaF9NTVpYczNHNFduR24?oc=5",
-   "datum": "2026-12-21T14:08:30+00:00",
-   "thema": "Care and home"
-  },
-  {
-   "titel": "Faraday Future Announces Sale of Its Vehicle Business Going Well; FFR to Attend CES 2027 with Major Launches Including Education Brain, Physical AI ProToken, Shared Cloud and Robot World 3.0",
-   "quelle": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFhqdG9takhVeFV3d2l3TlpPbWg0aHpFemh6cUZHLXF4eExVVHJHekJ3MVd5VFBtTmswUXpjNS1pREVET2pZVWJsU3prMDBHTWNsOXdNYW5pcDl0Y2lCZU1qNVdyck8takxpcU1jckVjSi1UWWp1M0FhNVJZYi1LVW1NSkZsY25fRGRaOXNOWQ?oc=5",
-   "datum": "2026-12-21T13:30:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "British AI start-up’s $45bn data centre suffers partial collapse",
-   "quelle": "The Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDVYMHFwZUx4bGZzb0dXSlJEUnYwWktxNG9hSUt4WWRWb2xWSjIzRV9FcVdIQmdhNEw4d2N1MWJMTGNjVjg5UE1VcWEwLXZwU0Ffc3JlWkNNV09IOWRvWUZtckY4b2VielkzMmpRUEpuOWVtUGtCYk52YVdPQnpvdlpTWnpEZDdHTEgxcFgwSFRYUkpNWWVxcW9LaDRiZmFNNmZEMEprQVdJeDR6?oc=5",
-   "datum": "2026-12-21T11:40:00+00:00",
-   "thema": "UK"
-  },
-  {
-   "titel": "Lucid Met Year-End Goals With New Gravity Robotaxi Prototype Line, Manager Says",
-   "quelle": "Electric Vehicles",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVF5cG92WlMxUndqSlNoeHU1UTE5WGE4WGZFdm5mZ3czOW5rV0VPV2VEOVBQb05xZ3dBUk9xajU5c1JBbDZBRnM3R0JkR0FJa0tNRVlnWjNhcHBBNjJVaU51VWRGY0lQWVpvWmVnaGZxbi12cEhSQVNoUVZxWXRXMXBsdVpoV1lVQ2t2bkM3UWp4MDI0RzRzamx1ZDF0eHBLZlpJ?oc=5",
-   "datum": "2026-12-21T11:34:00+00:00",
-   "thema": "Self-driving"
-  },
-  {
-   "titel": "Humanoid robots can dance and work, but getting them into your homes presents more issues",
-   "quelle": "Financial Post",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0pKcW81NzR0cUdsanpvZm44WmJIM3d0OWRKVFNFZl9LZW1pMXg4WkhPMzNyV0dGWEZyMEE2U2dyd2I0b3JJMEdqNUJhNG5pU2RxRXRKUlVUUzdTTDFyQ001ajhsNU5BMjRoSUh0T00xMW5GMXBpbE1aV1J2LXo1UFEzbmoyTUk?oc=5",
-   "datum": "2026-12-21T11:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Scotland's AI data centre activists have won a battle. Now for the bigger fight",
-   "quelle": "The National Scot",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWxKazVHaDgwNUFfUFBtZ180X3FTdlBGZXVPY0c5ZmthNHY5VFBXYTVweDJtZXplOElWdm9nT1JGdGRmcjJRaGhoR3Y1STJEYm0zSW5YeFl2THpvZWd1dlNfamtvRXRxYS1PMEc5ZTB2OU9lMnM5M0lxSDB5OWRVRElBcWhnTnQzSEptcUdWNnh3SE1CQ3Q0?oc=5",
-   "datum": "2026-12-21T10:16:08+00:00",
-   "thema": "Data centres"
-  },
-  {
-   "titel": "Black Box Plans To Hire Up To 1,000 Employees Amid Global AI Data Centre Boom",
-   "quelle": "Free Press Journal",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDJYWFJ2U0lKYjlsaEpKRFhUbE53QjZQZ0w4S040X0tkUmlib3BMcGg1ZFZYcE50TlZaMVF0M3RpSl83dXNDUWhFdWlKSVRhUWliUlJQMVJtRGVCLUozazVTVkRnb0lvSi12QVA5WjNlX1hSY3ZiaXJXZ3UtTXJBSzd3X3NOWXVMWkhkUkkzV2taOC1jaFBNV2xHMHJpWXM2N05UTnlXVDJjNU1melRvbTFvc1NlQXAz0gG-AUFVX3lxTFAzdmFJWnVVNWwwQzVtS042TlFEb1MyQnIyLUtXTzQ3ZUNRSDd4NnJOUnI1NFJUYVpoODRCem4tVHNSYnFCNEdOR1Z0OGw1RE5ic1lKbTBlLTdRM0NiZmJhVl9RRVJ5S3FPUml4OGh0TjFqaUFkcWhTa01qUGhtV1loY3I4Y0tPaHVDWmdXeXIzdmc3N1JzckxMQTVoODllNVVzVk43d1ZSOE02QWhPN2NYN3VsMWN2ZUkxWDJ6a0E?oc=5",
-   "datum": "2026-12-21T08:50:39+00:00",
-   "thema": "Data centres"
-  },
-  {
-   "titel": "Year in Review: Top 5 Speakers at Data Centre LIVE",
-   "quelle": "Data Centre Magazine",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWZDMUZDZGNHSWI5dUxYOEgyX29BbGxRbFNTUUZYam1SVFJsblZLM2RBcXhQWjQxR1UxQXpHZ09TcUZBTTV4TVVfcjhmVW1zek1tRFlsbVVTaWVBUmJndTJ3b3VwQkNjY21DdktTb1MzU254NEwzWUxVNHNIenJ2QmN2N0FNNEdxbGNWZGFLUXlhYVhIS2Z1WnZFb09kN3pR?oc=5",
-   "datum": "2026-12-21T08:30:00+00:00",
-   "thema": "UK"
-  },
-  {
-   "titel": "Amazon is reportedly building a home robot",
-   "quelle": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pcmpxMTJDVnI3bFU3QVZYcW9fWXE4MGJ0QUpGY3l5WXVSby1ldjNLQkh6am1neWNycXJYRlBmaXdjT1Y2b2tBU0wxQ0F3aFAtNTNUYy1ZNk1FQnhGZ0hMb3Q0c2UtXzVpdDY3RkRSWHZTcTRodjNsNjRlZWtXVjg?oc=5",
-   "datum": "2026-12-21T08:00:07+00:00",
-   "thema": "Care and home"
-  },
-  {
-   "titel": "Lidl is selling a robot vacuum cleaner that’s £115 cheaper than the Roomba version and you can get it in stores NOW",
-   "quelle": "The Sun",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkpqV0hQX3VTejJPM2dnV2ZULWFIdDJqZ1RDbGJFNTBzQmtYU0JuYU1hLTVwM1dzZmVUYUdtS1h4NjZpVzRac3JiVUtualhoRng2amdLVTJiWEtiSlljSUZLM3E2S2pBM2tfakRCd0psdkxxemFlUW9Lbi1iRUhUTXRXWk8yYVFU?oc=5",
-   "datum": "2026-12-21T08:00:00+00:00",
-   "thema": "UK"
-  },
-  {
-   "titel": "Humanoid Robots Seek a Place on the Factory Floor",
-   "quelle": "ISPI",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQURESGd0Rm5XTjQ2Z3BJck5kWXd5UTVrNTlGSHZXOUREX29rM3F6UTN4RDhqV2NMdXhwb01SbF83WUFqcnRxTjY5SHhGU0xDZFRvMGxnVjFQdmtuTlcwLUxUcDE1bW1CdHlfU2MzeWF6NDQ5b1hkR1JYQ1BibDF2ZUdwYWpkWGs5VmFpZ3REd0g5RTh3MUhablVtenZpdw?oc=5",
-   "datum": "2026-12-21T08:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Nscale data centre collapse claim clouds $69bn Anthropic project",
-   "quelle": "Financial-News.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGh2dDM3RFdheTNqVC12NC1zUnpaWXlqVnduYnlKampJOHN5ZnZ2Qks2N1JlRS1ELWZfejZObFotNDZzdWpPcFFKcWtoT29DenljOTRHeXYwZXRjeUdXdkFaRzhtSENDa0gzcmR6bi1lYldBdXVQU3BKR09GajBfdFFOeUhmSWxEdkY2SmVhcGNETXVQRXZSUXFDMTFKUQ?oc=5",
-   "datum": "2026-12-21T07:03:18+00:00",
-   "thema": "UK"
-  },
-  {
-   "titel": "CES 2027: Five Trends To Watch From A CES Veteran",
-   "quelle": "Yahoo News Canada",
-   "link": "https://ca.news.yahoo.com/ces-2027-five-trends-watch-150000919.html",
-   "datum": "2026-12-21T07:01:00+00:00",
-   "thema": "Care and home",
-   "text": "After 52 CES shows, the author outlines five trends for 2027: physical AI, robots, PCs, cars and wearables. The show runs from 6 to 9 January and marks its 60th anniversary. LG plans a first look at a two-legged home robot. Lenovo holds its keynote at the Sphere on 6 January, emphasising hybrid AI."
-  },
-  {
-   "titel": "Japan’s Donut Robotics, Nishimatsu Construction Partner to Develop Humanoids for Heavy Equipment",
-   "quelle": "theaiinsider",
-   "link": "https://theaiinsider.tech/2026/12/21/japans-donut-robotics-nishimatsu-construction-partner-to-develop-humanoids-for-heavy-equipment/",
-   "datum": "2026-12-21T05:27:00+00:00",
-   "thema": "Robots",
-   "text": "Donut Robotics and Nishimatsu Construction are teaching humanoid robots to operate excavators and other heavy machinery using existing controls. The companies plan AI models built on job-site operating data. Donut Robotics said its Cinnamon 2 humanoid has already run a backhoe under engineers' direction. Testing of how humanoids board and operate equipment is set for fiscal 2026."
-  },
-  {
-   "titel": "Vodafone trial 4G and 5G antennas that autonomously reshape mobile coverage",
-   "quelle": "ISPreview UK",
-   "link": "https://www.ispreview.co.uk/index.php/2026/12/vodafone-trial-4g-and-5g-antennas-that-autonomously-reshape-mobile-coverage.html",
-   "datum": "2026-12-21T05:05:00+00:00",
-   "thema": "Robots",
-   "text": "Vodafone ran a four-month trial in Athens, Greece, using physical AI to reshape 4G and 5G coverage automatically. Three passive antennas changed their coverage areas on remote commands from engineers, using small connected dipoles inside the antenna instead of a robotic arm. Vodafone said data throughput rose 5% to 10% at the site during some tested configurations. The operator said it is working toward fully autonomous, self-adapting networks, which it expects to form part of 6G."
-  },
-  {
-   "titel": "House to take up bill aimed at tightening AI export controls in wake of Nvidia investigations",
-   "quelle": "CBS News",
-   "link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-   "datum": "2026-12-21T05:02:00+00:00",
-   "thema": "Trade",
-   "text": "Senators approved a trio of bills early on Sunday, aiming to stop advanced artificial intelligence chips from reaching foreign adversaries. The House plans a brief session on Monday and is expected to approve similar legislation. The measures follow Nvidia's most advanced AI chips reaching China despite U.S. restrictions, a matter that has widened a congressional investigation."
-  },
-  {
-   "titel": "Kathy Hochul Backs AOC for 2028 Senate Race as Pair Target 'Unbridled' AI Data Centre Growth in New York",
-   "quelle": "International Business Times UK",
-   "link": "https://www.ibtimes.co.uk/kathy-hochul-backs-aoc-2028-senate-race-pair-target-unbridled-ai-data-centre-growth-new-york-1840033",
-   "datum": "2026-12-21T04:52:00+00:00",
-   "thema": "UK",
-   "text": "New York Governor Kathy Hochul has endorsed Alexandria Ocasio-Cortez for the 2028 US Senate race. Ocasio-Cortez praised Hochul's efforts against rapid data centre growth. Neither politician announced a blanket ban on AI technology, and their statements named no specific projects, new rules or deadlines. The endorsement followed Senate Democratic leader Chuck Schumer's decision to retire."
-  },
-  {
-   "titel": "The Zacks Analyst Blog Highlights BOTZ, ROBO, KOID, ROBT, BOTT and XLK",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-botz-085600953.html",
-   "datum": "2026-12-21T00:56:00+00:00",
-   "thema": "Care and home",
-   "text": "Zacks analysts say robotics ETFs, including BOTZ, ROBO, KOID, ROBT and BOTT, could benefit in 2027 from growing humanoid robot adoption and government support. Counterpoint Research data reported that global humanoid shipments topped 16,000 units in the third quarter of 2026. Japan's draft plan targets 350,000 AI robots by 2030, while South Korea's goal is 200,000."
-  },
-  {
-   "titel": "LG Electronics, Seoul National University to Establish Physical AI Research Center",
-   "quelle": "THE ELEC, Korea Electronics Industry Media",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QXzRPd3ViTU1pdmd3bUlnTGU5TTFQR1VTTkljdDdfLW9ENVR3RDkzNGZ3U0tXajV5UHA2bmN6V3lTUmtJbVZ0RHMxUFQ4WVJOanliUENlM2FyS1plcm5SVTlZTGxoTHM?oc=5",
-   "datum": "2026-12-20T22:50:47+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "DEEPX to Discuss Physical AI Commercialization With Global Tech Firms",
-   "quelle": "www.thelec.net",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tRV9xWjhnbWU1d3ZXWXRDYVFhbTJIU1hZMHZ6RGZ1Ul85Q0FxVlo5SW5tMmp4V3JPVzhSQ3dxQTJRR0dDdHZ0c3pwR2xNZXA5YnRVUFl6cm1hTVNZYzVZazFVM2ZMVzA?oc=5",
-   "datum": "2026-12-20T22:50:47+00:00",
+   "titel": "Physical AI manufacturing: EU has world-class know-how, but risks falling behind",
+   "quelle": "EU Science Hub",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5",
+   "datum": "2026-12-21T15:54:48+00:00",
    "thema": "Robots"
   }
  ]
